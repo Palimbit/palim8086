@@ -1,0 +1,31 @@
+{
+  "schema": "palimbit-fpga-component-v1",
+  "name": "palim8086",
+  "rtl": {
+    "native": [
+      "rtl/cpu/palim8086_queue.sv",
+      "rtl/cpu/palim8086_biu.sv",
+      "rtl/cpu/palim8086_eu.sv",
+      "rtl/cpu/palim8086_eu_compact.sv",
+      "rtl/cpu/palim8086_minimal.sv"
+    ],
+    "all": [
+      "rtl/cpu/palim8086_queue.sv",
+      "rtl/cpu/palim8086_biu.sv",
+      "rtl/cpu/palim8086_eu.sv",
+      "rtl/cpu/palim8086_eu_compact.sv",
+      "rtl/cpu/palim8086_minimal.sv",
+      "rtl/cpu/palim8288.sv",
+      "rtl/cpu/palim8086_maximum.sv",
+      "rtl/cpu/palim8284.sv",
+      "rtl/cpu/palim8086_inputs.sv",
+      "rtl/cpu/palim8086_frontend.sv",
+      "rtl/cpu/palim8086_isolated.sv"
+    ]
+  },
+  "assets": [],
+  "license": "GPL-3.0-or-later; marked verification tools retain GPL-2.0-or-later",
+  "top": "palim8086_minimal",
+  "documentation": "docs/interface.md",
+  "validation": "docs/validation.md"
+}

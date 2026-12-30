@@ -1,0 +1,143 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-11-21",
+  "baseline_revision": "18b0922",
+  "applies_after": "verification/maintenance-20261119.json",
+  "original_intake_records_unchanged": true,
+  "summary": "COMPACT_EXECUTION_UNIT: an implementation option of the execution unit, off by default. rtl/cpu/palim8086_eu.sv is not changed.",
+  "unchanged": {
+    "rtl/cpu/palim8086_eu.sv": {
+      "sha256": "21a84c39889b52a7c3cd68bd7e75ef8088f7cc17cf056ba419ed0c8fa38c70fa",
+      "reason": "The standard execution unit is byte for byte the reviewed one."
+    }
+  },
+  "changes": {
+    "README.md": {
+      "before_sha256": "49e9c077f60dd566e6a18468b0006bcae679edc61d3aea2686c49c18117a6a18",
+      "after_sha256": "5c66b6ea005bc6adb48e631fba7b52772e6779f8769d5902aa6c577048709979",
+      "reason": "Mentions COMPACT_EXECUTION_UNIT and docs/compact-execution-unit.md; the file lists are no longer described by their number of files."
+    },
+    "component.json": {
+      "before_sha256": "d1dcb1804f2cf2d629bcfba195dead13cc272ffc94b43834c7eaeb29552c4abe",
+      "after_sha256": "d796a5b75c55deb7cb839dc6e2c1f733aa03328cf12a145bdf3330def0950d7c",
+      "reason": "Lists rtl/cpu/palim8086_eu_compact.sv in both file groups."
+    },
+    "docs/interface.md": {
+      "before_sha256": "e8ee44b988dfcc6fd142094759474f28de72e4eaf6244ae00cfc8fcb5d8c277d",
+      "after_sha256": "d4bcbf0b9922a955cfc040b203ac7eccbc4d96436c9f69cae1056f1caf6732a7",
+      "reason": "Documents COMPACT_EXECUTION_UNIT."
+    },
+    "docs/validation.md": {
+      "before_sha256": "dca630a2605f406f1e445968c2f846880f5f373980b542bfffc58720075e09e4",
+      "after_sha256": "a9665a4210a499066bedce82605c2df20c2795ad6bac14222eda3ceded59cb97",
+      "reason": "Points to the comparison of the two execution units."
+    },
+    "rtl/all.f": {
+      "before_sha256": "bc51afea6e98fdd409a190046b0483b07f091eecf5257a724893c197e846ed1b",
+      "after_sha256": "62857d1e36f6b674863a510e3133789c295df2fc6c3e90e71a194ac00dc73c80",
+      "reason": "Lists rtl/cpu/palim8086_eu_compact.sv."
+    },
+    "rtl/cpu/palim8086_isolated.sv": {
+      "before_sha256": "30826e411bb85c58545bcfc4c4107a75c64864f60d50dc77df14e53eb3c1612a",
+      "after_sha256": "0216f3396960ce49cfae65ba590946c7763e2ba21c86b2b461c4e772701e3068",
+      "reason": "Passes COMPACT_EXECUTION_UNIT (default 0) to palim8086_maximum."
+    },
+    "rtl/cpu/palim8086_maximum.sv": {
+      "before_sha256": "ab4dedaf5f25b0cd83fe4214c0619399664e6ac7c073897fe343e53b0b687a90",
+      "after_sha256": "ab38863532824ea398a8db7ad8fbc5aca22bfcac90af77b4603baacbabbf5d7a",
+      "reason": "Passes COMPACT_EXECUTION_UNIT (default 0) to palim8086_minimal."
+    },
+    "rtl/cpu/palim8086_minimal.sv": {
+      "before_sha256": "c2e9039fe3955ba3e385fe12cc3c01170ee0ea5c77bb86b569fcc22c9ff8b690",
+      "after_sha256": "080475c89db7482be26b84a990bc910f40be635e637310e07b2f714d3cde21aa",
+      "reason": "Parameter COMPACT_EXECUTION_UNIT (default 0) selects palim8086_eu or palim8086_eu_compact in a generate block. With the default the same execution unit is built; its instance path is standard.eu instead of eu."
+    },
+    "rtl/native.f": {
+      "before_sha256": "aef743ea79bc4e16727bf980b19ddd77c6b3d0de9263ae0d81467e15c031f8fc",
+      "after_sha256": "5bd8570b9e535733e837704acd2eedeb41391e7e6dbc4bcbb021f6fcdce99fb9",
+      "reason": "Lists rtl/cpu/palim8086_eu_compact.sv."
+    },
+    "tools/check_cpu_nmos_bus_edges.py": {
+      "before_sha256": "576cc271b97954f6ec48e95d2a5dfa62239b0f888675eea221d72cfa201df2d5",
+      "after_sha256": "a18528beea79753ad094f6a86ca380261d96db596960df9755ab7927028aaec8",
+      "reason": "Accepts an executable built with --execution-unit: the compact unit it compiled is hash-checked like the other RTL files. The checks themselves are unchanged."
+    },
+    "tools/check_cpu_nmos_closure.py": {
+      "before_sha256": "807a3e335c65b63a6a573c1accc527a0a5e0e9d6218b2226afc8955903dcfcfd",
+      "after_sha256": "c8a52378a679298cfbd8bb3dde7afe5add75ffd1d75c9133f7e0613795fc5644",
+      "reason": "Accepts an executable built with --execution-unit: the compact unit it compiled is hash-checked like the other RTL files. The checks themselves are unchanged."
+    },
+    "tools/check_cpu_nmos_events.py": {
+      "before_sha256": "516b035043ef1118bbbabe0ede41489bdfc417baa2d776e4e3209d44e9034c25",
+      "after_sha256": "a6a4a49d3bfef9928fe6a1dd5afd3212a6f0b4691526708008b53003fe1cf993",
+      "reason": "Accepts an executable built with --execution-unit: the compact unit it compiled is hash-checked like the other RTL files. The checks themselves are unchanged."
+    },
+    "tools/check_cpu_nmos_flag_edges.py": {
+      "before_sha256": "f14e8c8c082a75d7abaee3dbbed01e4f5364a6da18ed0bff274019413a8adfdf",
+      "after_sha256": "748832cd8b93bc93b3bf94c833ded2f982419592dfec90a2bd4ee537747549b8",
+      "reason": "Accepts an executable built with --execution-unit: the compact unit it compiled is hash-checked like the other RTL files. The checks themselves are unchanged."
+    },
+    "tools/check_cpu_nmos_wait.py": {
+      "before_sha256": "fc1a8911951efee8e7fc66cd0c40a21b5a813d726afb28f0af539cb0d9e325bb",
+      "after_sha256": "0eab1b8c0fae4b8b5b96d7f4784562f8e5ee7a7d47c2f308e229123df74f12ea",
+      "reason": "Accepts an executable built with --execution-unit: the compact unit it compiled is hash-checked like the other RTL files. The checks themselves are unchanged."
+    },
+    "tools/check_export.py": {
+      "before_sha256": "cf2ffdca77eb836f94c01ca799f8536d6cb763d544b1fe09934d3c156d6a5991",
+      "after_sha256": "60cb519e47814640fc892a6ffc6b3a5e7536a19678b1db95af87ce03d7cb0efe",
+      "reason": "Reports the number of RTL files it checked instead of a fixed 10."
+    },
+    "tools/check_lint.py": {
+      "before_sha256": "168a493709f2b1ff2ee2af0b0dea28ea826f7187bbd6601ddc3f44173df2c282",
+      "after_sha256": "04b3ce407d70eddf5c7067eaaffb44ae7bb80497a9602a6eea7aaab5158cf482",
+      "reason": "Lints the three CPU tops a second time with COMPACT_EXECUTION_UNIT=1."
+    },
+    "tools/measure_cpu_eu.py": {
+      "before_sha256": "17912b2d60e9f66a294e3d9513d0d06e3917f1f7b5f832c086638606b82c165c",
+      "after_sha256": "919ce41d7d9984c78a118daecda379870556f85e122aa5c0502822c5f7b8ebaa",
+      "reason": "Takes --compact-execution-unit for the standalone area probe."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "fcfde394ecb44e34b4803814593dee00e5126b8eb42f4142893efb5fdade98c2",
+      "after_sha256": "f655e2cec64dd2c7f13710a33951e22d5f13b29d128e60e93e6857dd1a88edc8",
+      "reason": "Follows this manifest after verification/maintenance-20261119.json."
+    },
+    "tools/run_cpu_eu.py": {
+      "before_sha256": "5e3029e93b6cbac37727666f292cd0f79f770c9f3939cb18efc187d24c9c75e0",
+      "after_sha256": "4d0078c79746d2695e0e7383885116a7d82b4a2a6b5ea4aba595cbb0254ed1f7",
+      "reason": "Takes --execution-unit: compact builds the top with COMPACT_EXECUTION_UNIT=1, lockstep builds both units and compares every output on every clock. Without the argument the commands are the ones run before. lockstep-control builds a compact unit that waits one clock too long and passes only if the lockstep run stops."
+    },
+    "tools/run_cpu_isolated.py": {
+      "before_sha256": "939fcaa41253e262b84832c8252fca80c8cdb658f895c84aaf55536868b226db",
+      "after_sha256": "337f94325adb4c7cf9c467c30a9c3b7c2dd55b8b5e541ba7002c52efe7c801bb",
+      "reason": "Takes --execution-unit: compact builds the top with COMPACT_EXECUTION_UNIT=1, lockstep builds both units and compares every output on every clock. Without the argument the commands are the ones run before."
+    },
+    "tools/run_cpu_maximum.py": {
+      "before_sha256": "16b2d960b6a31256d4c128f0dc582611f7ab4b6a1c1191f379704bf4837a6b02",
+      "after_sha256": "a9bb870fa93c4716aac7a06e5a69a112088ab8f94963de112174eb3072ecfb4d",
+      "reason": "Takes --execution-unit: compact builds the top with COMPACT_EXECUTION_UNIT=1, lockstep builds both units and compares every output on every clock. Without the argument the commands are the ones run before."
+    }
+  },
+  "added": {
+    "rtl/cpu/palim8086_eu_compact.sv": {
+      "sha256": "1c216e97f5971fdb61fbd49479d11eab22c1ab1840b8d52c43722740832d3a57",
+      "reason": "Compact execution unit, generated from rtl/cpu/palim8086_eu.sv by tools/compact_eu.py."
+    },
+    "tools/compact_eu.py": {
+      "sha256": "eb79f28fb08f18c8c52bf1db3d1b3f7c2b41c3a96112044a11bc9c4f39791a71",
+      "reason": "Derives the compact unit from the standard one, or checks that the committed file is the derived one."
+    },
+    "tools/compact_lockstep.py": {
+      "sha256": "5b601732e90d7c510e70396451103ac6a35ffe301f9d82bc94930f5616e0fcf1",
+      "reason": "Writes the lockstep wrapper used by the runners."
+    },
+    "tools/tests/test_compact_eu.py": {
+      "sha256": "5d30ac7f2b891a07c2faa9608f29b2d99a05fd2aaaed8718cae81425d15a5577",
+      "reason": "Unit tests of the derivation and of the wrapper."
+    },
+    "docs/compact-execution-unit.md": {
+      "sha256": "ce9cd924cb66f438846455b5244a898bc311de4ab043270a3c454e9f7bb05708",
+      "reason": "Describes the option."
+    }
+  }
+}

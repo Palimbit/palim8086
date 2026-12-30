@@ -1,0 +1,75 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-12-24",
+  "baseline_revision": "513735e",
+  "applies_after": "verification/maintenance-20261219.json",
+  "original_intake_records_unchanged": true,
+  "summary": "Fixes before release 0.1.0. The BIU no longer drops the second cycle of a split word when bus_hold is raised in the T4 of the first; unchanged on every clock against the previous revision in the directed, pin-level and SST comparisons that were run. Header comments, notes and verification tools. Simulation only.",
+  "changes": {
+    "docs/area-optimizations.md": {
+      "before_sha256": "acb8425dd4a22cf2b17e97d8dcf85850a178d34a230289e9539bf5415eadeb87",
+      "after_sha256": "d735909849cc9cce197bb90f4d41cbd66d928146b97d43c3cd652830a7e317d2",
+      "reason": "Says which execution unit the arithmetic comparison applies to."
+    },
+    "docs/interface.md": {
+      "before_sha256": "d4bcbf0b9922a955cfc040b203ac7eccbc4d96436c9f69cae1056f1caf6732a7",
+      "after_sha256": "fbcce2376a57174887b8076859f6724f97cb3ca7fa6317008fa86e7b9692e347",
+      "reason": "bus_hold and bus_atomic contract; how to treat the outputs of the 8284 and 8288 models."
+    },
+    "rtl/cpu/palim8086_biu.sv": {
+      "before_sha256": "5cfa347d6c8c1fd4bea63f48208c2d5e74318ada42069173c4ed745c628059e1",
+      "after_sha256": "fa2a4c11fe91e774e2cd6fb245978d3cb4941eb221159d8070d3c728bd2194b8",
+      "reason": "The pending second cycle of a split word is resumed after bus_hold; the header states the bus_hold contract."
+    },
+    "rtl/cpu/palim8284.sv": {
+      "before_sha256": "06b37e3bc07d69f24e08170e99230c86ef71e17b07c38aec7bd8d0d163bf15a3",
+      "after_sha256": "3589e5fb413bd675d9d539f6b928d4906c8c9735bccec068a709c6220268e81c",
+      "reason": "Header comment only: pin model, not a clock source for other logic."
+    },
+    "rtl/cpu/palim8288.sv": {
+      "before_sha256": "e6898d30161d4b893d5043553a47a2d1093e01869e242fe7d4975794eff09d98",
+      "after_sha256": "4e60cf261ac93e8628aae869cf1e16a5c946bd96a2f71bf443ce7590dbcec6fe",
+      "reason": "Header comment only: pin model, not a clock source."
+    },
+    "sim/cpu_biu_bridge.cpp": {
+      "before_sha256": "c0d22ede7ee0c2cedbc86109ed66156b1f6a957341c3771f816f1da010d25e25",
+      "after_sha256": "3f154153589d559e7fddfa0d49303114d52b03c68877c895f418bfba3742b5a5",
+      "reason": "Adds the bus_hold input to the tick protocol."
+    },
+    "tools/check_cpu_isolated.py": {
+      "before_sha256": "17f95bd17c163d359797d1ad52d4885f647edf226bf1edaa9731eb42d52a073b",
+      "after_sha256": "70a9bda407679ee62368e51a61ba0546db765354d31f343c48438086056d9ec5",
+      "reason": "Records difference_seen for an executable built with --reference."
+    },
+    "tools/compact_lockstep.py": {
+      "before_sha256": "5b601732e90d7c510e70396451103ac6a35ffe301f9d82bc94930f5616e0fcf1",
+      "after_sha256": "f46899ecfc76a6251e9af490366fccc44c8d4259f1a06c27999503400257b6ee",
+      "reason": "Finds the top by its declaration instead of by file name."
+    },
+    "tools/cpu_biu.py": {
+      "before_sha256": "4f56518d5e4436d09e809838548a36ab6bd6b7c78d520633f4a5a38a52edfb3a",
+      "after_sha256": "e5ac0ab8c0315d0ca8e053ac909259bd9ba8c091a927921bb63927d607f43ee0",
+      "reason": "Two directed cases with bus_hold."
+    },
+    "tools/reference_lockstep.py": {
+      "before_sha256": "c09053c1503a0573b5bb09f5b5187396ba14ce0367fee7b91fad48e42563ab1e",
+      "after_sha256": "fc71d0ac34d3f27a7565d7e0ba80681919b2e2a2a80d1bb70f41caf580470baa",
+      "reason": "Adds build_folder()."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "db72b01345996956f4aa1a42a6e75df834f8d6e67902c567c71a243d4e4ae729",
+      "after_sha256": "5c1822e7b7d2df65990edbb975a7e743679c189a0b86c667d22fc788ef1efe7f",
+      "reason": "Adds this manifest."
+    },
+    "tools/tests/test_compact_eu.py": {
+      "before_sha256": "c8e0b7a77703e092011d975ce215c5120979107deb4d728739eb7e2320313e40",
+      "after_sha256": "dcdeac07ddaae769e54fe8cfbe597b5cf8c547fdf031193655f5d6249ab44f0b",
+      "reason": "Test of the lookup by declaration."
+    },
+    "tools/tests/test_reference_lockstep.py": {
+      "before_sha256": "58cc2708e55213d63889029353cace88630e0b283bf8d785d72547c1eaaceed4",
+      "after_sha256": "0d4123a20af7755c63a132aee47cf9b2777dfce764d0da482af82f488347b091",
+      "reason": "Test of build_folder()."
+    }
+  }
+}

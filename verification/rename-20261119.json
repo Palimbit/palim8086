@@ -1,0 +1,442 @@
+{
+  "schema": "palimbit-identifier-rename-v1",
+  "date": "2026-11-19",
+  "baseline_revision": "59c73f9c9f253bf21e106de2d652602178ccbaca",
+  "decision": "Owner decision, 2026-11-19: the CPU is reusable in any core, so production modules and files drop the pc1512 prefix. Clean cut: no compatibility aliases; consumers adapt separately and are not edited from this project. Same date: the owner, as copyright holder of the RTL, bridges and original tools, relicenses that code from MIT to GPL-3.0-or-later before any release.",
+  "functional_change": false,
+  "substitutions": [
+    [
+      "pc1512_8086_",
+      "palim8086_"
+    ],
+    [
+      "pc1512_8284",
+      "palim8284"
+    ],
+    [
+      "pc1512_8288",
+      "palim8288"
+    ],
+    [
+      "PC1512_LAB_NO_MAIN",
+      "PALIM8086_LAB_NO_MAIN"
+    ],
+    [
+      "SPDX-License-Identifier: MIT",
+      "SPDX-License-Identifier: GPL-3.0-or-later"
+    ]
+  ],
+  "retained_names": {
+    "sim/pc1512_early_board.hpp": "Bounded fixture of the PC1512 board itself; the name is accurate.",
+    "pc1512-* report and contract schema identifiers": "Data-format names shared with preserved evidence; unchanged.",
+    "docs/pc1640-decode-sharing.md, contrib/pc1640-decode-sharing.patch": "Describe a PC1640 contribution; the patch keeps the path it was written against.",
+    "LICENSE, NOTICE.md attribution": "Contributor credit is not renamed."
+  },
+  "preceding_change": {
+    "pull_request": 3,
+    "commits": [
+      "35d5071",
+      "2893a5f"
+    ],
+    "summary": "Taken conditional jumps suspend prefetch; merged by owner decision before the rename. manifest_sha256 on palim8086_eu.sv is the last hash in maintenance-20261112.json; before_sha256 is the merged file.",
+    "limits": "Short-queue Jcc timing is bounded by tools/check_jcc_suspend.py, not measured on hardware; see the pull request."
+  },
+  "historical_records_sha256": {
+    "verification/origin.json": "c2d25f1c0791a57ee76fff75c0399e6bf84a4b7d852215a74cf66fa274707a14",
+    "verification/maintenance-20261112.json": "e14c1965c5fb87f9cc686d59db8672b3b5a10ac3279f81f4fb2a21fa825dfdd9",
+    "verification/modrm-promotion-20261112.json": "5adf953b31a2b562b405b47e40baeb4c37f605be4563d56b8b31528d70c31dd4",
+    "verification/pc1640-decode-sharing-20261112.json": "254ebc198b9f7469a4c08ef0aa3d001d577a99ad324c0674f781016af9952c9c",
+    "verification/area-optimization-origin.json": "812305ce1490af1788c3e3d79316678b3adecc66401ed0aa0dae0a009f941d2f",
+    "verification/8086/decode-coverage.json": "b76f32f22dbbed6bbddfea7620894af607c8d6156cdbbd95432753c7942c5aee",
+    "verification/8086/PROVENANCE.md": "2599caf4be742d209065151b4f7057b0d2fc424e747c3ec36b5391c172f17e6c",
+    "contrib/pc1640-decode-sharing.patch": "3d02df70957463b1f05b8d71f0a317b7e6831b4c249ffeca5556f24497630ccd",
+    "evidence/area-20261028/arithmetic.json": "46429fb4df9d894edcff1ba779e55afaf1d91b5bd406b835870072388b3fa8fc",
+    "evidence/area-20261028/summary.json": "9ceb0278d8098597108eb9c8a03fe165716bd7c95b0e257421d8db4d43604039",
+    "evidence/extraction-20261028/SHA256.json": "9e962ba059a46653d73e245aa7808436428596729a5036f53cee0e66e7611f55",
+    "evidence/extraction-20261028/bank-unit.log": "1e5411f113c8fbedb3933945db5edabdf3554be03360e71f0e26aa4a0a4415c3",
+    "evidence/extraction-20261028/frontend.log": "4fc685a53c4a22890448c952a21531def584c67e92d38e3ac1588419fe614d18",
+    "evidence/extraction-20261028/maximum.log": "adb1a590b374ada49eda7f5c52e362d9065e2514a5a0e1d57fb60664e0af2bb0",
+    "evidence/extraction-20261028/negative-inta.log": "36e2daa09975dc25862fb652c9ad6eab1cdfbfa70e521ae67dab928c04300328",
+    "evidence/extraction-20261028/negative-reset.log": "fe9650c5fc69966db63dbfa31dcd3556dcd34135e6c03ddc184d7a32df941b7a",
+    "evidence/extraction-20261028/summary.json": "92780d93b2d4e743cb0486ed8106600e33997a6eefe3a07f3014a96af019b11b",
+    "evidence/modrm-20261112/arithmetic.json": "7196249bbd60da942e54cdbc01e3da56b0aecb40295525e535c7c2279680f98c",
+    "evidence/modrm-20261112/branch-fill.json": "9a9eb00d28a5fa09ebf826897b7f1dfdc3ced1ca66f938fb13a82a8ab0a9d512",
+    "evidence/modrm-20261112/equivalence.json": "990fe040a7527c0ab22c53389d1befc925feb82e30f64b6682348c28bc627f63",
+    "evidence/modrm-20261112/eu-verified.json": "be7547824b773f827c44122e2625cf9a79c398061d0e95e5ef500d8dfaf1965b",
+    "evidence/modrm-20261112/summary.json": "69fe2a053ee5c30e09b65fd7993e4601e7dec1b9debca2c92100e8b6a302cf6a",
+    "evidence/review-20261112/summary.json": "8cf9a5eac48a17ab4f3a82fbae4c012387989605926a66d97a58df98e4279282",
+    "LICENSES/original-root-license.txt": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23"
+  },
+  "files": {
+    ".gitignore": {
+      "previous_path": ".gitignore",
+      "before_sha256": "e584f0011eacd9b0ebd241ca9e481e7454d3c8965ea94a7f57b4c90c60f5627e",
+      "after_sha256": "7854a7dee15d198d4fcd4b1ad78edc5cf687195f00fe2161c84eae7a7a77968a",
+      "kind": "reviewed-edit"
+    },
+    "LICENSE": {
+      "previous_path": "LICENSE",
+      "before_sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "after_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "kind": "reviewed-edit"
+    },
+    "NOTICE.md": {
+      "previous_path": "NOTICE.md",
+      "before_sha256": "a1d2a0fb33493be871a990996d3f07f5aae4aca2998d480efccf52615448fb5e",
+      "after_sha256": "c14b272fbf762c117d72074710be1054c0bd0488c6b768fd6ff03181c3a911f9",
+      "kind": "reviewed-edit"
+    },
+    "README.md": {
+      "previous_path": "README.md",
+      "before_sha256": "aee18d9eba2fa2d71c07e6f166b50315fafce81656fec9be4e8945085b82f469",
+      "after_sha256": "8de99e8201daac390f010bda8847c5a617b37d79f60d120b439575d7494db9d6",
+      "kind": "reviewed-edit"
+    },
+    "component.json": {
+      "previous_path": "component.json",
+      "before_sha256": "3047e3ad584b6a66c0b8efd2e6bb398bda12ac367ef5afdb3fa290b3c282cd5d",
+      "after_sha256": "d1dcb1804f2cf2d629bcfba195dead13cc272ffc94b43834c7eaeb29552c4abe",
+      "kind": "reviewed-edit"
+    },
+    "docs/area-optimizations.md": {
+      "previous_path": "docs/area-optimizations.md",
+      "before_sha256": "4b1ec429760c74a962d0a832ae30f8c6bb7aeb47f10f626fdc3023dd4fa0fcda",
+      "after_sha256": "acb8425dd4a22cf2b17e97d8dcf85850a178d34a230289e9539bf5415eadeb87",
+      "kind": "identifier-substitution"
+    },
+    "docs/interface.md": {
+      "previous_path": "docs/interface.md",
+      "before_sha256": "780629de8f0b144971a0a8e8ec68abd78ccdb6745fad78830e1e39fb86e43f53",
+      "after_sha256": "f6585a3a71f91adb7b1165dac9a4272bc5536c73e345516ddc2426827a03c27f",
+      "kind": "identifier-substitution"
+    },
+    "rtl/all.f": {
+      "previous_path": "rtl/all.f",
+      "before_sha256": "c8eaca24c834ada1196ba436250c98e4fbac4b1baa5a03b854157268bd9aec66",
+      "after_sha256": "bc51afea6e98fdd409a190046b0483b07f091eecf5257a724893c197e846ed1b",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_biu.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_biu.sv",
+      "before_sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+      "after_sha256": "e4cf4d5d7fdb11515b5a0999aeeff4750247682c319d43d8ba2d05014c713446",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_eu.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_eu.sv",
+      "before_sha256": "d13150792547aca1952ce2a04b42361a1114e71030cd06e55a969f7f94ac1133",
+      "after_sha256": "7d0ecedd4b7578dc94247f5d745a42b7f28d893e2858e6d29c4b82b1d4264b55",
+      "kind": "identifier-substitution",
+      "manifest_sha256": "e88ecbd21be00e41c5df8530797c8867da55ed37b4f3b2f12c5ff753a0c7b347"
+    },
+    "rtl/cpu/palim8086_frontend.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_frontend.sv",
+      "before_sha256": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+      "after_sha256": "372684b7d61f0063c56a64cc61d4f88792a8f7d6034a5780e03332f4d8fe67b7",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_inputs.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_inputs.sv",
+      "before_sha256": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+      "after_sha256": "3a5df432ba4b22acbc862f45c04245b4e28c2d77a65733183f82eac7eb1c7eb9",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_isolated.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_isolated.sv",
+      "before_sha256": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3",
+      "after_sha256": "f9a95b1ce2a1fee28c399b75d54f137b1eeae53d2c397f7a4d1ee7d8e7e42614",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_maximum.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_maximum.sv",
+      "before_sha256": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+      "after_sha256": "08f462b987f0a09869763d334979e76b09c0546f6f3a4e90ba7b40d9a6ee49d3",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_minimal.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_minimal.sv",
+      "before_sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+      "after_sha256": "c2e9039fe3955ba3e385fe12cc3c01170ee0ea5c77bb86b569fcc22c9ff8b690",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8086_queue.sv": {
+      "previous_path": "rtl/cpu/pc1512_8086_queue.sv",
+      "before_sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+      "after_sha256": "73b50ad4021a492d8f975c2c630aef2484d7c88092ae279f18966e0d1b58cada",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8284.sv": {
+      "previous_path": "rtl/cpu/pc1512_8284.sv",
+      "before_sha256": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+      "after_sha256": "355e741ff04d8dc48f1e651398929c1baf2b1b5e750a6b18d80e874e5d0e0c20",
+      "kind": "identifier-substitution"
+    },
+    "rtl/cpu/palim8288.sv": {
+      "previous_path": "rtl/cpu/pc1512_8288.sv",
+      "before_sha256": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+      "after_sha256": "1d568fd46ab3a27e6dafc3ae09813a4ece31b47739fe5926deabeb181dc10cd6",
+      "kind": "identifier-substitution"
+    },
+    "rtl/native.f": {
+      "previous_path": "rtl/native.f",
+      "before_sha256": "3138b104655213ed2f6d84201c5b6531549f7cf23583763dbb0837fc30f76f4c",
+      "after_sha256": "aef743ea79bc4e16727bf980b19ddd77c6b3d0de9263ae0d81467e15c031f8fc",
+      "kind": "identifier-substitution"
+    },
+    "sim/area_arithmetic_test.cpp": {
+      "previous_path": "sim/area_arithmetic_test.cpp",
+      "before_sha256": "ea7adf9213bbd0b7107938962b21884d209d7c5b7f781fc6c75e30212a84fb8f",
+      "after_sha256": "aef5bafdf02fe7b03c7d2463b76c73cce82ba5f34f3e514019fada6edb8629a3",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_bios_test.cpp": {
+      "previous_path": "sim/cpu_bios_test.cpp",
+      "before_sha256": "171aebed87625d8a4bfc08574fb9aab15fd2969e5f82631c7f57cdb991ed1133",
+      "after_sha256": "cb1d9858f117b3f4163f9ccfe4ac236e21c4c558cfee4b47e57976215e8b7702",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_biu_bridge.cpp": {
+      "previous_path": "sim/cpu_biu_bridge.cpp",
+      "before_sha256": "ba6528ae7b5d646b67b3dbc458dc17f06fb0798738bbee4ab50dc27e7d3c851d",
+      "after_sha256": "c0d22ede7ee0c2cedbc86109ed66156b1f6a957341c3771f816f1da010d25e25",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_eu_bridge.cpp": {
+      "previous_path": "sim/cpu_eu_bridge.cpp",
+      "before_sha256": "718d27d13ce29dd32e276821fad8aebd56a64e7dd6759d075af0ad0909888497",
+      "after_sha256": "942c84c6bc5f102b0c03379f2861ce4a57f8fc4c29e5f9d292046b88037e9407",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_frontend_test.cpp": {
+      "previous_path": "sim/cpu_frontend_test.cpp",
+      "before_sha256": "cd022ef205e4b875207047724542b6daab3ad9fcf4f9c85ca6b93bf9d622489a",
+      "after_sha256": "78d30a6136c29b8b0265351da2ce049ba5624add9064881bead74aa0f8283092",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_isolated_test.cpp": {
+      "previous_path": "sim/cpu_isolated_test.cpp",
+      "before_sha256": "8419b5c50c51f196421bd3f2b3f1c3f44a3e9c5c4a5578fd0639f897c6930136",
+      "after_sha256": "10eb8fc0ed525321f013da5d617834147c0eb8fc78b8a83814e4be143bd791e1",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_maximum_test.cpp": {
+      "previous_path": "sim/cpu_maximum_test.cpp",
+      "before_sha256": "898c398bae7f09ba6a492bebfda42e20369d30a7520310566d87e84f3df1ee41",
+      "after_sha256": "fa58051fd88545b8eb3e51b39f2997de5bd8e68167f706ad760fcb54cc9c8ef0",
+      "kind": "identifier-substitution"
+    },
+    "sim/cpu_queue_tb.sv": {
+      "previous_path": "sim/cpu_queue_tb.sv",
+      "before_sha256": "4c097ff6b5afb16ed5edaea6156327f32a519c4410f45d49fdf70863331e9b8a",
+      "after_sha256": "26b9234f6054c38d419128bec6c4a5e905ef9250dcfde37e9f9cc9247ace2468",
+      "kind": "identifier-substitution"
+    },
+    "sim/pc1512_early_board.hpp": {
+      "previous_path": "sim/pc1512_early_board.hpp",
+      "before_sha256": "acde061d122bea077cfa85603bca5d3e011254e574dfb9867f83f64cacaab89f",
+      "after_sha256": "b6fea7ec320f5fbd5d3d9e728589f109ee33d9f0480a4b221284b9c43f293f53",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_branch_fill.py": {
+      "previous_path": "tools/check_branch_fill.py",
+      "before_sha256": "9d12ac6e9a3654426c6a8325f8d82ecde8760bb6b4691b186ffdde98fbdbd75e",
+      "after_sha256": "59bf3b4497fc796320dafc1e119d6ca820d4e895df4d2695a144c99e5a075e14",
+      "kind": "reviewed-edit"
+    },
+    "tools/check_cpu_nmos_event_timing.py": {
+      "previous_path": "tools/check_cpu_nmos_event_timing.py",
+      "before_sha256": "e04c586cfc069946b0988c50f207e6849e4706efdbc649ca9b8c6423bd641996",
+      "after_sha256": "4e7269be3e71bb769ba1008db23843347d137ab06d97f59598ef63c7ecd43eb1",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_cpu_nmos_events.py": {
+      "previous_path": "tools/check_cpu_nmos_events.py",
+      "before_sha256": "cc6630a2c4870d7b7a76d56bdb5bfde2b15ec33c9f4f7f6e8622736158fe7f37",
+      "after_sha256": "516b035043ef1118bbbabe0ede41489bdfc417baa2d776e4e3209d44e9034c25",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_cpu_nmos_flag_edges.py": {
+      "previous_path": "tools/check_cpu_nmos_flag_edges.py",
+      "before_sha256": "5737180f014a9229a24e931fbb3e57acdc9015e67643bee3efe00627ba864659",
+      "after_sha256": "f14e8c8c082a75d7abaee3dbbed01e4f5364a6da18ed0bff274019413a8adfdf",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_cpu_nmos_wait.py": {
+      "previous_path": "tools/check_cpu_nmos_wait.py",
+      "before_sha256": "ea9de0cc3b6ae98230149f183fbb257ebea89eed68661f41ba02b8ecbe39cf61",
+      "after_sha256": "fc1a8911951efee8e7fc66cd0c40a21b5a813d726afb28f0af539cb0d9e325bb",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_export.py": {
+      "previous_path": "tools/check_export.py",
+      "before_sha256": "0c28740c612b696b2192443aa1dbc51411b3f49894547ef133a99003d4885450",
+      "after_sha256": "cf2ffdca77eb836f94c01ca799f8536d6cb763d544b1fe09934d3c156d6a5991",
+      "kind": "reviewed-edit"
+    },
+    "tools/check_jcc_suspend.py": {
+      "previous_path": "tools/check_jcc_suspend.py",
+      "before_sha256": "a0fba803dbf0ab4d070f0abde00c22d373f3aa96b47cfff6f2fd3b27a37269e2",
+      "after_sha256": "4e466e8bd64e8b815a6f8f148439031238370b1cc2c726fc5a0618e63e49d6d5",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_modrm_equivalence.py": {
+      "previous_path": "tools/check_modrm_equivalence.py",
+      "before_sha256": "c3c9da46b478ea26a80043f5a8304b8943fe31705644b96e6dcde58e4fd808c1",
+      "after_sha256": "4cf7f4a24e0f180b5d077bf5f3ac2e9548e152c4ca8bf92c7cd023c11995e1ee",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_release.py": {
+      "previous_path": "tools/check_release.py",
+      "before_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "after_sha256": "4ca0d9129c2b53f4cc9c546c6ebce4f5860819ee0c38746a5c4930ebb9de0bdb",
+      "kind": "reviewed-edit"
+    },
+    "tools/collect_extraction.py": {
+      "previous_path": "tools/collect_extraction.py",
+      "before_sha256": "f02c499b067135e70638a768388b0dece5cdd0e83248ecb6d39527abaaecffda",
+      "after_sha256": "f0c7689aa0f1278f4043c6404e1f6995718c15134c3135fd54ea7577da532ceb",
+      "kind": "identifier-substitution"
+    },
+    "tools/cpu_biu.py": {
+      "previous_path": "tools/cpu_biu.py",
+      "before_sha256": "ddc7ed0a8cfd87d0611be70e7e5d10b87c36366d0f648ab8ef835990c36d01da",
+      "after_sha256": "4f56518d5e4436d09e809838548a36ab6bd6b7c78d520633f4a5a38a52edfb3a",
+      "kind": "reviewed-edit"
+    },
+    "tools/cpu_coverage.py": {
+      "previous_path": "tools/cpu_coverage.py",
+      "before_sha256": "4ed87195953a943de80994a076d05c34fd8f3c403de35380068f1785d1fff089",
+      "after_sha256": "76597aa205a7d22909c270a80452e1e7c441e728ac0ab6b1673a1160b52a451e",
+      "kind": "identifier-substitution"
+    },
+    "tools/cpu_eu_timing.py": {
+      "previous_path": "tools/cpu_eu_timing.py",
+      "before_sha256": "cc2f8def69023f0d8f328ded80da4ab57eb6bdf35b47608fbfc90e905211d302",
+      "after_sha256": "c89c31fcada494260a14c0fa2d9691c828b657327fd49cc9c7e3e700f0c806a3",
+      "kind": "identifier-substitution"
+    },
+    "tools/cpu_transport.py": {
+      "previous_path": "tools/cpu_transport.py",
+      "before_sha256": "a5af2df1144873dc2777c65506b2531aaa1277c7ea398b777a08a4cfb174b767",
+      "after_sha256": "090bdaaa8510cd78edfb8861925de3bb012b4e7c8231f54f9062dd2e24c4d4b9",
+      "kind": "identifier-substitution"
+    },
+    "tools/measure_cpu_biu.py": {
+      "previous_path": "tools/measure_cpu_biu.py",
+      "before_sha256": "1ddbd630d7719c5e82273fa09a9edccba1df919bbdd02acd2d2ddabf2b998dd6",
+      "after_sha256": "4372091aca26481f2e6b51ed4c2ae4524324bef21613c6caa092f4571db00dfa",
+      "kind": "identifier-substitution"
+    },
+    "tools/measure_cpu_eu.py": {
+      "previous_path": "tools/measure_cpu_eu.py",
+      "before_sha256": "229279c781088e2de295cda7aaa9f29307442d63c49d44cbe2deea8a40be5139",
+      "after_sha256": "17912b2d60e9f66a294e3d9513d0d06e3917f1f7b5f832c086638606b82c165c",
+      "kind": "identifier-substitution"
+    },
+    "tools/measure_cpu_frontend.py": {
+      "previous_path": "tools/measure_cpu_frontend.py",
+      "before_sha256": "ab32ec53eaa2463e21122242e698ac3ce6378090a1ace3847022fb1a0d9681c0",
+      "after_sha256": "f73d8dae1615112ab4eb3bda5176ba573e3e659d2bdec3e74fe42c73bc6ef3c6",
+      "kind": "identifier-substitution"
+    },
+    "tools/measure_cpu_isolated.py": {
+      "previous_path": "tools/measure_cpu_isolated.py",
+      "before_sha256": "ac74bdb15100ba9bacf76f4950a50462ee5de3f8d857b9102fe9f04ce49d55c6",
+      "after_sha256": "ab095eaf81e3b90438287869aa62390509f6cb6c050dc9a695cfe31cc43fdd36",
+      "kind": "identifier-substitution"
+    },
+    "tools/modrm_profile.py": {
+      "previous_path": "tools/modrm_profile.py",
+      "before_sha256": "9d4a3e2485a52380d66fc7c3a4b58686d2d55dcaaf2439dc767b9ce83c9d5f96",
+      "after_sha256": "b58e478d9877deaaba16287bbb0b7ce18b903c0d5dba0f25dda6ffe69c426678",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_area_equivalence.py": {
+      "previous_path": "tools/run_area_equivalence.py",
+      "before_sha256": "850543538ed34d6dcd310440f8ac5c28d863c65ca26a84ccac819e2eac97755a",
+      "after_sha256": "7c92bc4088514e4ac7cbe8561b4bf5f6e94eef668ff44e449aae18ddbe02d69f",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_biu.py": {
+      "previous_path": "tools/run_cpu_biu.py",
+      "before_sha256": "9839b186dd3edf6099d0f262793f24163c3907dc7ac17539d90b43534f42cd97",
+      "after_sha256": "357c1370484a09c6801221b1f5b25683ad2a357f74fe3865a9543582802cd323",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_eu.py": {
+      "previous_path": "tools/run_cpu_eu.py",
+      "before_sha256": "8cab06319e5e642f00fbe86405734498257907e7c352c794eee70cc1a8e3ce35",
+      "after_sha256": "5e3029e93b6cbac37727666f292cd0f79f770c9f3939cb18efc187d24c9c75e0",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_frontend.py": {
+      "previous_path": "tools/run_cpu_frontend.py",
+      "before_sha256": "6769bcf35f93df2d399b60812314605de352cb3cc9d758924600e613f7cef1c0",
+      "after_sha256": "ca31176d2f39fb79a5b3c5fce21f5bcacf43e97003e4dbca3445f89b0ef65c4d",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_isa_suite.py": {
+      "previous_path": "tools/run_cpu_isa_suite.py",
+      "before_sha256": "7d4539c25390b455393879081b65c9145f254c2ecb0a491b5c67abeedb5c9a4e",
+      "after_sha256": "5ab97f6f85e7ad6a2835f2384b7e44f20d9e0c020d64ca55149c22e9abe14841",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_isolated.py": {
+      "previous_path": "tools/run_cpu_isolated.py",
+      "before_sha256": "edcc1dc4263cada032352d61e3ad9ec11e2c81b99ac9ec6a1a6035bf5a29eab9",
+      "after_sha256": "9d65d7b0584ccc1762515a8b03da0e831ea198adde1cefed28290988665938a9",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_maximum.py": {
+      "previous_path": "tools/run_cpu_maximum.py",
+      "before_sha256": "f38590a2fba3137cf0418b3558f3c6453a88b9a48ce1ebbede5c934b4b0a5800",
+      "after_sha256": "3b65650db2794930c29f4dd8ce6876c2c5cb856cc55d4926fe5e463c73eeae4c",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_cpu_timing_suite.py": {
+      "previous_path": "tools/run_cpu_timing_suite.py",
+      "before_sha256": "a48c19fc199521bbb99ce6e84e0452992cf3a8e699be96676af492ceb5f5a0c9",
+      "after_sha256": "848b9d2f3cd10cffb4e466d799db3caa1c38974ee6c1d9c24e136a74f2017513",
+      "kind": "identifier-substitution"
+    },
+    "tools/tests/test_cpu_transport.py": {
+      "previous_path": "tools/tests/test_cpu_transport.py",
+      "before_sha256": "af17fea7107251e327aecebae62963a119aee04e6e1e6e688a95c8c07cf42737",
+      "after_sha256": "d305e1f3f708fe3724d3a0f297a9fbeb0c239914776fab7ec427cdb701744dd4",
+      "kind": "identifier-substitution"
+    },
+    "tools/toolchain.py": {
+      "previous_path": "tools/toolchain.py",
+      "before_sha256": "2c6ed34c1d553bc4b5f22203489b495927291f3ccbee74e6135e8c4433d4482f",
+      "after_sha256": "25040f6970e9766b7f67b68888a66fff9b5e0af21219c7da2d6c342771caa1e8",
+      "kind": "identifier-substitution"
+    },
+    "verification/8086/isolated-interface.json": {
+      "previous_path": "verification/8086/isolated-interface.json",
+      "before_sha256": "57c6a7ba818d886a3bbc39818a03ddb2199522e136eef8091cb83a4aabdf1834",
+      "after_sha256": "ee8c5a25340a61ef349af0800b0f08503c2c706d18944c21f74c57061e28cffb",
+      "kind": "identifier-substitution"
+    },
+    "verification/8086/maximum-interface.json": {
+      "previous_path": "verification/8086/maximum-interface.json",
+      "before_sha256": "d3d6e9c5d9351486b9dbd30a0a75e86e75dd938c007aec9078b85f54bc82f554",
+      "after_sha256": "7badb41facfbd7833e5d6f0621f9b0030d3005f963ed778b3954b42073f1c4c6",
+      "kind": "identifier-substitution"
+    },
+    "verification/8086/nmos-event-contract.json": {
+      "previous_path": "verification/8086/nmos-event-contract.json",
+      "before_sha256": "eb95a4c5db6c7afe746be7722d3b88390dd7a0a0e4720a8ae014eba9699f7df0",
+      "after_sha256": "23592ed2c1518f17fece093f28363b45b9c22fc0608955b331ba345b11091a8e",
+      "kind": "identifier-substitution"
+    }
+  },
+  "license_change": {
+    "from": "MIT",
+    "to": "GPL-3.0-or-later",
+    "scope": "Files whose SPDX header was MIT; GPL-2.0-or-later verification files keep their headers.",
+    "basis": "Owner statement, 2026-11-19: the PC1512 and PC1640 cores and this CPU are the owner's own unreleased work, intended for GPL-3 release. No MIT copy was distributed.",
+    "root_license": "LICENSE is now the GPL-3.0-or-later text; the earlier MIT root text is LICENSES/original-root-license.txt.",
+    "not_changed": "Third-party terms: CoreMach-derived GPL-2.0-or-later lineage and the external MIT SingleStepTests dataset.",
+    "copyright_notice": "Owner decision: the holder is named by the pseudonym rtzor with the Palimbit organization, replacing the generic \"PC1512 FPGA contributors\"."
+  }
+}

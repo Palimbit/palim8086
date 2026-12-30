@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "compared_exact_baseline_and_production_expressions": true,
+  "other_RTL_equivalent_after_comment_whitespace_and_decl_position_normalization": true,
+  "observation": {
+    "passed": true,
+    "checks": 2524288,
+    "byte_ALU_cases": 262144,
+    "word_EA_random_cases": 1000000,
+    "string_stride_cases": 262144
+  },
+  "steps": [
+    {
+      "name": "verilate",
+      "exit_code": 0,
+      "log_sha256": "9163ea8917199b5f56768a1c6874ab919d8479a90497178e890e4ed76959a515"
+    },
+    {
+      "name": "compile",
+      "exit_code": 0,
+      "log_sha256": "8e9ff56ae8edc891a3da7417813a0cef188e551bfbed021bba204d9c69e89df1"
+    },
+    {
+      "name": "run",
+      "exit_code": 0,
+      "log_sha256": "f99a23d6a58274ff5bc8dbf51cf63764b755d5959027de0c3ba8df74a5ea2135"
+    }
+  ],
+  "baseline_EU_sha256": "515a64ad0c994e25103075cdb7605bf2c20a74a2af2e9e3ab73bb51cf42c0104",
+  "production_EU_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054"
+}

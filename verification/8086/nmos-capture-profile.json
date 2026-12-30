@@ -1,0 +1,120 @@
+{
+  "schema": "pc1512-nmos-event-capture-profile-v2",
+  "status": "admission implemented; no physical NMOS 8086 capture acquired",
+  "required_provenance": [
+    "Scope-specific: CPU bench identity, or physical PC1512 board revision and PIC/wait configuration",
+    "CPU package marking,date code and stepping if identifiable",
+    "measured clock frequency and duty cycle",
+    "ROM identity/hash if firmware used",
+    "test program bytes and SHA256",
+    "initial registers/segments/stack and stimulus sequence",
+    "analyzer model,firmware,sample rate and channel mapping",
+    "original capture size,SHA256,owner and acquisition time"
+  ],
+  "required_signals": [
+    "CLK",
+    "INTR",
+    "NMI",
+    "TEST",
+    "READY",
+    "S2:S0",
+    "QS1:QS0",
+    "ALE",
+    "LOCK",
+    "INTA",
+    "AD15:AD0",
+    "BHE",
+    "A19:A16"
+  ],
+  "stimulus_groups": [
+    "INTR held until acknowledge with IF0/1",
+    "NMI held high for at least3CLK then a second rising edge after ISR start",
+    "STI/IRET/POPF and MOV/POP ES/SS/DS followed by ordinary and prefixed instructions",
+    "Busy WAIT release/INTR/NMI at each of5poll phases",
+    "MUL/DIV/CL255 interrupted early/middle/late",
+    "REP plus segment/LOCK prefixes in both orders,including IP wrap",
+    "Even/odd stack and known READY extensions"
+  ],
+  "comparison_markers": [
+    "request transition",
+    "last pre-event opcode QS",
+    "first and second INTA T1/T2/T3/Tw/T4",
+    "IVT IP/CS reads",
+    "FLAGS/CS/IP writes",
+    "handler CODE fetch",
+    "first handler opcode QS"
+  ],
+  "acceptance": [
+    "Identify NMOS/HMOS specimen explicitly; CMOS SST remains a separate reference",
+    "Keep analyzer original immutable and derived decoded clocks separate",
+    "Decode using external bus signals; EU internal state is not physical ground truth",
+    "Preserve raw QS one-clock delay and clock edges; no offsets fitted to make totals match",
+    "Report undefined data,missing channels and unknown clock mapping as unqualified",
+    "Reconcile INTA2-versus3idle interpretation and LOCK T2-to-T2 before exact pin claims",
+    "Observed continuous clock must meet manually reviewed limits from identified specimen datasheet; no default NMOS limits guessed from generic8086 name",
+    "Original analyzer export,derived CSV and stimulus hash-bound; admission only permits manual contrast,never proves authenticity or timing",
+    "MOO1.1 text says rawS2:S0 but decode table3..6 differs from Intel physical encoding; no automatic MOO import/remap until resolved against pinned producer",
+    "Missing INTR/NMI/TEST request edge or fewer than two INTA assertions for INTR lacks sufficient prehistory; TF must be set initially"
+  ],
+  "synthetic_traces_are_physical_evidence": false,
+  "board_programming_authorized_by_this_file": false,
+  "VDU_SDRAM_modified": false,
+  "production_CPU_selected": false,
+  "z8086_fallback_retained": true,
+  "admission_tool": "tools/cpu_nmos_capture.py",
+  "bundle_schema": "pc1512-nmos-capture-v2",
+  "admission_scope": {
+    "cpu-bench": "Intel NMOS/HMOS 8086 in maximum mode; external CPU markers only; no PC1512 board certification",
+    "pc1512-board": "same CPU admission plus board revision, board identity reference, PIC configuration and wait-state recipe; manual system qualification still required"
+  },
+  "bundle_fields": [
+    "schema,origin,test_fixture,cpu(manufacturer,model,technology,bus_width,marking,identity_reference)",
+    "owner,acquired_at,analyzer_model,analyzer_firmware,sample_rate_hz,supply_voltage",
+    "export_recipe,initial_state_recipe,initial_registers(ax,bx,cx,dx,cs,ss,ds,es,sp,bp,si,di,ip,flags),initial_queue",
+    "mode=maximum,status_encoding=physical-S2:S0,QS_time_basis=raw-pin-time,fitted_shift_ns=0",
+    "channels,channel_mapping,capture_format=raw-edge-csv-v1",
+    "original,capture,program: each path(relative bundle),size,sha256; original separate from CSV",
+    "clock:continuous_during_execution,specification_reference,limits_reviewed_by,period_min_ns,period_max_ns,high_min_ns,low_min_ns",
+    "scope,event(INTR,NMI,TF,TEST); pc1512-board also board_revision,board_identity_reference,PIC_configuration,wait_state_recipe"
+  ],
+  "raw_csv": {
+    "columns": [
+      "time_ns",
+      "CLK",
+      "INTR",
+      "NMI",
+      "TEST",
+      "READY",
+      "RESET",
+      "ALE",
+      "LOCK_N",
+      "INTA_N",
+      "BHE_N",
+      "S",
+      "QS",
+      "AD",
+      "A_HIGH"
+    ],
+    "encoding": "UTF-8 full-level rows at every recorded edge, strictly increasing nonnegative decimal ns; grouped pins unsigned decimal or 0x hexadecimal, no unknowns silently replaced",
+    "widths": {
+      "CLK": 1,
+      "INTR": 1,
+      "NMI": 1,
+      "TEST": 1,
+      "READY": 1,
+      "RESET": 1,
+      "ALE": 1,
+      "LOCK_N": 1,
+      "INTA_N": 1,
+      "BHE_N": 1,
+      "S": 3,
+      "QS": 2,
+      "AD": 16,
+      "A_HIGH": 4
+    },
+    "polarity": "_N is raw active-low pin voltage; S is physical S2:S0,QS is QS1:QS0; A_HIGH is multiplexed A19/S6:A16/S3,AD and BHE remain multiplexed; no address/T-state inference",
+    "uncertainty": "sample quantum reported; at least ten samples per observed shortest CLK period is a proposed intake criterion, not an Intel specification",
+    "markers": "request edges,INTA assertions,raw QS transitions and rise samples, all at original ns; consecutive QS=F samples preserved"
+  },
+  "reference_inventory": "verification/8086/nmos-capture-sources.json"
+}

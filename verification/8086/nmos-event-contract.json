@@ -1,0 +1,111 @@
+{
+  "schema": "pc1512-nmos-event-contract-v2",
+  "target": "Amstrad PC1512, documented 8086-2 at8MHz, maximum mode",
+  "base_commit": "4f3659ba6c2a1fa2a7dc370766513801deb4bd55",
+  "scope": "Manufacturer-document contrast and authored simulation; owner selected no physical capture in this phase",
+  "sources": {
+    "amstrad": {
+      "asset_id": "pc1512-z8086-ref-amstrad-tr1-html-20261023",
+      "url": "https://www.seasip.info/AmstradXT/1512tech/section1.html",
+      "locator": "Amstrad Technical Reference1.1",
+      "use": "8086-2,8MHz,maximum-mode identity; not specimen marking/stepping proof"
+    },
+    "intel1979": {
+      "url": "https://studylib.net/doc/27791273/9800722-03-the-8086-family-users-manual-oct79",
+      "title": "Intel9800722-03,The8086FamilyUser'sManual,October1979",
+      "access": "link-only manufacturer document transcription; no local original acquired",
+      "locators": [
+        "WAIT and TEST, five-clock retest interval",
+        "2.6 pp2-24/2-26 table2-3",
+        "2.7 p2-42 repeated strings",
+        "4 table4-6 p4-18",
+        "AppendixA AP-67 ppA-26/A-28"
+      ]
+    },
+    "intel8086": {
+      "url": "https://userpages.cs.umbc.edu/squire/8086-datasheet.pdf",
+      "title": "Intel8086 HMOS-III datasheet,September1990,order231455-005; later than PC1512,not a stepping identification",
+      "access": "link-only primary PDF,pp10-11 interrupt operations and figure6",
+      "use": "NMI edge/rearm,INTR level,second acknowledge vector,atomic acknowledge pair"
+    },
+    "die_decode": {
+      "url": "https://www.righto.com/2023/07/undocumented-8086-instructions.html",
+      "title": "Ken Shirriff, original 8086 die/decoder research, July 2023",
+      "access": "link-only original research; behavior only, no imported microcode",
+      "use": "0F POP CS, F1 LOCK, CS loads preserve prefetched queue"
+    },
+    "clock_generator": {
+      "url": "https://www.ndr-nkc.de/download/datenbl/i8284a.pdf",
+      "title": "Manufacturer 8284A/8284A-1 clock generator datasheet (hosted scan)",
+      "access": "link-only; download attempts timed out, no local original acquired",
+      "use": "EFI divide-three, 33 percent CLK, PCLK half-frequency, READY ASYNC one/two-stage, falling-edge reset; digital compatible-device reference, not PC1512 specimen identification"
+    }
+  },
+  "documented_rules": {
+    "segment_load_shadow": "MOV/POP segment load delays ordinary boundary recognition through entry to following instruction; its WAIT/REP internal polls remain interruptible in the documented model. CS uses same segment datapath policy; undocumented CS sampling is not silicon-qualified.",
+    "prefix_atomicity": "Prefixes and their instruction form one interrupt boundary",
+    "REP_restart": "After interruption between complete iterations, savedIP names the last prefix immediately before the primitive; earlier prefixes are lost",
+    "STI_IRET": "Intel1979 describes one following instruction before INTR recognition; retained and explicitly tested",
+    "NMI": "Rising edge latched,not IF-masked; held high produces one request; another edge after ISR start can nest without IRET; input pulse greater than2clocks required at real pins",
+    "WAIT": "Busy WAIT retests TEST at five-clock intervals; interrupts recognized after a wait-test cycle. Synthetic synchronous NMI edge must reach its latch before the polling edge; no physical aperture claim",
+    "INTR": "Level request held through recognition; two acknowledges; only second low byte supplies type",
+    "priority": "Internal software/divide,thenNMI,thenINTR,thenTF; partial stack frame cannot be preempted",
+    "WAIT_refetch": "Busy WAIT accepted event drains old CODE, redirects to restart IP and performs a real extra CODE fetch before vector/acknowledge entry. Restart prefix count and absolute phase remain specimen-unqualified.",
+    "INTA_LOCK": "Pin LOCK active first T2 through just before second T2; logical reservation/arbitration protects both complete INTA cycles; no intervening CODE transfer.",
+    "INTA_BHE": "BHE low during T1 of first acknowledge; AD floats during both."
+  },
+  "published_processing_clocks": {
+    "INTR": 61,
+    "NMI": 50,
+    "single_step": 50,
+    "INT_imm8": 51,
+    "INT3": 52,
+    "INTO_taken": 53
+  },
+  "timing_boundaries": {
+    "published": "Processing after recognition,not total request-to-useful-handler latency",
+    "simulation_markers": [
+      "synchronous request tick",
+      "EU enters external event path",
+      "first INTA T1 if present",
+      "first vector T1",
+      "last stack sample",
+      "interrupt_taken",
+      "first handler opcode queue consumption"
+    ],
+    "mapping_to_NMOS": "Unqualified; no automatic padding or clock-offset fitting to published totals",
+    "waits": "0/1/7 per bus cycle synthetic READY extension; not PC1512 PIC/chipset wait policy",
+    "odd_stack": "Three saved words split into six bus cycles;12extra bus clocks plus three extra per-cycle wait penalties",
+    "INTA_idle_conflict": "Main manual figure4-19 previously interpreted as3idle clocks; same-volume AP-67 text A-28 says2. Keep current3 and record competing source,do not qualify exact NMOS gap from OCR"
+  },
+  "unqualified": [
+    "Physical NMOS specimen/stepping and analog setup/hold/metastability",
+    "Recognition aperture and mapping of processing50/61clocks to internal47/60markers",
+    "Exact specimen-dependent INTA idle count and electrical LOCK/BHE edges",
+    "Physical WAIT-refetch/prefix-restart and TF/shadow sampling phase",
+    "NMOS undefined FLAGS and unpredictable invalid forms",
+    "Full-chip/board pads and power-up RC; standalone virtual fits do not certify full system budget"
+  ],
+  "z8086_fallback_retained": true,
+  "VDU_SDRAM_modified": false,
+  "production_CPU_selected": false,
+  "edge_policy": {
+    "CS_loads": "0F POP CS and MOV CS register/memory (including bit5 aliases) update future CODE segment without queue flush or IP change; preserve a committed CODE cycle. Relative clock placement inferred, no physical stepping claim.",
+    "F1": "LOCK alias per original decode research; same RMW/arbitration rules as F0.",
+    "WAIT_TF": "Busy WAIT does not independently trap; completing WAIT can trap. Protected following WAIT/REP enters before event; event polls remain interruptible after primitive/wait test. This is the documented-rule model, not a claim of measured silicon.",
+    "undefined_flags": "No NMOS undefined-bit values claimed. Native CMOS SST masks and existing saved INT0 arithmetic-flag qualification unchanged. Defined/control flags are always checked; no blanket masks or new relaxed comparisons.",
+    "invalid_forms": "Structurally invalid register LEA/LDS/LES, register far-pointer forms and unimplemented encodings retain explicit local unsupported status; no invented 8086 #UD. Undefined hardware side effects require a separate specimen contract."
+  },
+  "digital_frontend": {
+    "top": "palim8086_frontend",
+    "EFI_Hz": 24000000,
+    "CPU_Hz": 8000000,
+    "PCLK_Hz": 4000000,
+    "CPU_duty": "1/3",
+    "reset": "External RES low held >=4 CLK; reset_pin updated at falling CLK. Adapter asynchronously asserts reset, releases after ten complete CPU rising edges; ten is an explicit conservative digital model budget for the documented approximate recovery, not a measured exact Intel delay. Power-up RC/50us analog behavior excluded.",
+    "CDC": "INTR/NMI/TEST two rising-edge flip-flops with synchronization attributes; >=2-clock NMI pulse required. This FPGA safety policy is separate from the synchronous common-bank EU timing and unqualified for exact NMOS aperture.",
+    "READY": "8284 compatible input qualification/ASYNC selection; maximum shell samples synchronous READY on falling CLK before end-of-transfer data sample. Asynchronous raw memory READY must use the front end.",
+    "RQGT": "RQ0 priority, late T3/Tw request not granted at same T4, split-word/LOCK/INTA atomicity, one dead CLK after return; phase model only.",
+    "scope": "Standalone separate modules, no board wiring/integration; 8288 system-bus mode is the PC1512 target. Peripheral IOB/MCE/PDEN modes and 8087 arithmetic excluded."
+  }
+}

@@ -1,0 +1,1054 @@
+{
+  "passed": true,
+  "directed": [
+    {
+      "name": "mov-immediates-aliases",
+      "latency": 0,
+      "instructions": 5,
+      "ticks": 35,
+      "status": "pass"
+    },
+    {
+      "name": "add-flags-registers",
+      "latency": 0,
+      "instructions": 3,
+      "ticks": 22,
+      "status": "pass"
+    },
+    {
+      "name": "bp-default-ss-and-last-prefix",
+      "latency": 0,
+      "instructions": 2,
+      "ticks": 55,
+      "status": "pass"
+    },
+    {
+      "name": "moffs-segment-wrap-and-stores",
+      "latency": 0,
+      "instructions": 4,
+      "ticks": 74,
+      "status": "pass"
+    },
+    {
+      "name": "near-jump-flush",
+      "latency": 0,
+      "instructions": 2,
+      "ticks": 31,
+      "status": "pass"
+    },
+    {
+      "name": "backward-jump",
+      "latency": 0,
+      "instructions": 3,
+      "ticks": 48,
+      "status": "pass"
+    },
+    {
+      "name": "far-jump-flush",
+      "latency": 0,
+      "instructions": 2,
+      "ticks": 33,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-keeps-queued-byte",
+      "latency": 0,
+      "instructions": 4,
+      "ticks": 38,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-jump-reloads-byte",
+      "latency": 0,
+      "instructions": 4,
+      "ticks": 56,
+      "status": "pass"
+    },
+    {
+      "name": "unsupported-is-not-nop",
+      "latency": 0,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "reset-cancels-uncommitted-add",
+      "latency": 0,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "cold-reset-authored-vector",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "mov-immediates-aliases",
+      "latency": 1,
+      "instructions": 5,
+      "ticks": 40,
+      "status": "pass"
+    },
+    {
+      "name": "add-flags-registers",
+      "latency": 1,
+      "instructions": 3,
+      "ticks": 25,
+      "status": "pass"
+    },
+    {
+      "name": "bp-default-ss-and-last-prefix",
+      "latency": 1,
+      "instructions": 2,
+      "ticks": 61,
+      "status": "pass"
+    },
+    {
+      "name": "moffs-segment-wrap-and-stores",
+      "latency": 1,
+      "instructions": 4,
+      "ticks": 83,
+      "status": "pass"
+    },
+    {
+      "name": "near-jump-flush",
+      "latency": 1,
+      "instructions": 2,
+      "ticks": 35,
+      "status": "pass"
+    },
+    {
+      "name": "backward-jump",
+      "latency": 1,
+      "instructions": 3,
+      "ticks": 54,
+      "status": "pass"
+    },
+    {
+      "name": "far-jump-flush",
+      "latency": 1,
+      "instructions": 2,
+      "ticks": 38,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-keeps-queued-byte",
+      "latency": 1,
+      "instructions": 4,
+      "ticks": 41,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-jump-reloads-byte",
+      "latency": 1,
+      "instructions": 4,
+      "ticks": 59,
+      "status": "pass"
+    },
+    {
+      "name": "unsupported-is-not-nop",
+      "latency": 1,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "reset-cancels-uncommitted-add",
+      "latency": 1,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "cold-reset-authored-vector",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "mov-immediates-aliases",
+      "latency": 7,
+      "instructions": 5,
+      "ticks": 76,
+      "status": "pass"
+    },
+    {
+      "name": "add-flags-registers",
+      "latency": 7,
+      "instructions": 3,
+      "ticks": 43,
+      "status": "pass"
+    },
+    {
+      "name": "bp-default-ss-and-last-prefix",
+      "latency": 7,
+      "instructions": 2,
+      "ticks": 100,
+      "status": "pass"
+    },
+    {
+      "name": "moffs-segment-wrap-and-stores",
+      "latency": 7,
+      "instructions": 4,
+      "ticks": 165,
+      "status": "pass"
+    },
+    {
+      "name": "near-jump-flush",
+      "latency": 7,
+      "instructions": 2,
+      "ticks": 59,
+      "status": "pass"
+    },
+    {
+      "name": "backward-jump",
+      "latency": 7,
+      "instructions": 3,
+      "ticks": 90,
+      "status": "pass"
+    },
+    {
+      "name": "far-jump-flush",
+      "latency": 7,
+      "instructions": 2,
+      "ticks": 68,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-keeps-queued-byte",
+      "latency": 7,
+      "instructions": 4,
+      "ticks": 71,
+      "status": "pass"
+    },
+    {
+      "name": "self-modifying-jump-reloads-byte",
+      "latency": 7,
+      "instructions": 4,
+      "ticks": 106,
+      "status": "pass"
+    },
+    {
+      "name": "unsupported-is-not-nop",
+      "latency": 7,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "reset-cancels-uncommitted-add",
+      "latency": 7,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "cold-reset-authored-vector",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "all-add-mov-modrm-registers",
+      "latency": 0,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "add-immediate-flag-edges",
+      "latency": 0,
+      "instructions": 22,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-odd",
+      "latency": 0,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-offset-wrap",
+      "latency": 0,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-physical-wrap",
+      "latency": 0,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "reset-preserves-completed-first-byte-cancels-second",
+      "latency": 0,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "all-add-mov-modrm-registers",
+      "latency": 1,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "add-immediate-flag-edges",
+      "latency": 1,
+      "instructions": 22,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-odd",
+      "latency": 1,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-offset-wrap",
+      "latency": 1,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-physical-wrap",
+      "latency": 1,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "reset-preserves-completed-first-byte-cancels-second",
+      "latency": 1,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "all-add-mov-modrm-registers",
+      "latency": 7,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "add-immediate-flag-edges",
+      "latency": 7,
+      "instructions": 22,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-odd",
+      "latency": 7,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-offset-wrap",
+      "latency": 7,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "word-add-load-store-physical-wrap",
+      "latency": 7,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "reset-preserves-completed-first-byte-cancels-second",
+      "latency": 7,
+      "instructions": 0,
+      "status": "pass"
+    },
+    {
+      "name": "independent-alu-ranges-carry-overflow",
+      "latency": 0,
+      "instructions": 416,
+      "status": "pass"
+    },
+    {
+      "name": "inc-dec-preserve-carry",
+      "latency": 0,
+      "instructions": 20,
+      "status": "pass"
+    },
+    {
+      "name": "cmp-test-memory-read-only",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "independent-alu-ranges-carry-overflow",
+      "latency": 1,
+      "instructions": 416,
+      "status": "pass"
+    },
+    {
+      "name": "inc-dec-preserve-carry",
+      "latency": 1,
+      "instructions": 20,
+      "status": "pass"
+    },
+    {
+      "name": "cmp-test-memory-read-only",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "independent-alu-ranges-carry-overflow",
+      "latency": 7,
+      "instructions": 416,
+      "status": "pass"
+    },
+    {
+      "name": "inc-dec-preserve-carry",
+      "latency": 7,
+      "instructions": 20,
+      "status": "pass"
+    },
+    {
+      "name": "cmp-test-memory-read-only",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "xchg-all-register-aliases",
+      "latency": 0,
+      "instructions": 128,
+      "status": "pass"
+    },
+    {
+      "name": "segments-lea-no-access-immediate-store-odd-exchange",
+      "latency": 0,
+      "instructions": 7,
+      "status": "pass"
+    },
+    {
+      "name": "xchg-all-register-aliases",
+      "latency": 1,
+      "instructions": 128,
+      "status": "pass"
+    },
+    {
+      "name": "segments-lea-no-access-immediate-store-odd-exchange",
+      "latency": 1,
+      "instructions": 7,
+      "status": "pass"
+    },
+    {
+      "name": "xchg-all-register-aliases",
+      "latency": 7,
+      "instructions": 128,
+      "status": "pass"
+    },
+    {
+      "name": "segments-lea-no-access-immediate-store-odd-exchange",
+      "latency": 7,
+      "instructions": 7,
+      "status": "pass"
+    },
+    {
+      "name": "all-jcc-predicates-and-ip-wrap",
+      "latency": 0,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "loop-jcxz-zero-wrap-and-flags",
+      "latency": 0,
+      "instructions": 32,
+      "status": "pass"
+    },
+    {
+      "name": "push-sp-predecrement-pop-sp-and-wrap",
+      "latency": 0,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "near-call-return-and-prefetch-redirect",
+      "latency": 0,
+      "instructions": 5,
+      "status": "pass"
+    },
+    {
+      "name": "far-call-return-stack-order",
+      "latency": 0,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "all-jcc-predicates-and-ip-wrap",
+      "latency": 1,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "loop-jcxz-zero-wrap-and-flags",
+      "latency": 1,
+      "instructions": 32,
+      "status": "pass"
+    },
+    {
+      "name": "push-sp-predecrement-pop-sp-and-wrap",
+      "latency": 1,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "near-call-return-and-prefetch-redirect",
+      "latency": 1,
+      "instructions": 5,
+      "status": "pass"
+    },
+    {
+      "name": "far-call-return-stack-order",
+      "latency": 1,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "all-jcc-predicates-and-ip-wrap",
+      "latency": 7,
+      "instructions": 512,
+      "status": "pass"
+    },
+    {
+      "name": "loop-jcxz-zero-wrap-and-flags",
+      "latency": 7,
+      "instructions": 32,
+      "status": "pass"
+    },
+    {
+      "name": "push-sp-predecrement-pop-sp-and-wrap",
+      "latency": 7,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "near-call-return-and-prefetch-redirect",
+      "latency": 7,
+      "instructions": 5,
+      "status": "pass"
+    },
+    {
+      "name": "far-call-return-stack-order",
+      "latency": 7,
+      "instructions": 4,
+      "status": "pass"
+    },
+    {
+      "name": "intr-two-inta-vector-stack-and-iret",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-edge-hold-rearm-no-inta",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "sti-one-instruction-shadow",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "mov-ss-shadow-covers-sp-update-and-nmi",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-wait-and-enabled-intr-wakeup",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-masked-intr-and-nmi-wakeup",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "tf-sampling-and-iret-restoration",
+      "latency": 0,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-priority-and-pending-trap-before-isr",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "intr-before-pending-single-step",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "intr-two-inta-vector-stack-and-iret",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-edge-hold-rearm-no-inta",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "sti-one-instruction-shadow",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "mov-ss-shadow-covers-sp-update-and-nmi",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-wait-and-enabled-intr-wakeup",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-masked-intr-and-nmi-wakeup",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "tf-sampling-and-iret-restoration",
+      "latency": 1,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-priority-and-pending-trap-before-isr",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "intr-before-pending-single-step",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "intr-two-inta-vector-stack-and-iret",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-edge-hold-rearm-no-inta",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "sti-one-instruction-shadow",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "mov-ss-shadow-covers-sp-update-and-nmi",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-wait-and-enabled-intr-wakeup",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "hlt-masked-intr-and-nmi-wakeup",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "tf-sampling-and-iret-restoration",
+      "latency": 7,
+      "instructions": 3,
+      "status": "pass"
+    },
+    {
+      "name": "nmi-priority-and-pending-trap-before-isr",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "intr-before-pending-single-step",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "rep-zero-count-no-access-no-flags-change",
+      "latency": 0,
+      "instructions": 10,
+      "status": "pass"
+    },
+    {
+      "name": "rep-movsw-df-source-override-es-fixed-wrap",
+      "latency": 0,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "repe-cmps-mismatch-repne-scas-match",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "rep-interrupt-complete-element-and-restart-prefix",
+      "latency": 0,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "rep-zero-count-no-access-no-flags-change",
+      "latency": 1,
+      "instructions": 10,
+      "status": "pass"
+    },
+    {
+      "name": "rep-movsw-df-source-override-es-fixed-wrap",
+      "latency": 1,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "repe-cmps-mismatch-repne-scas-match",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "rep-interrupt-complete-element-and-restart-prefix",
+      "latency": 1,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "rep-zero-count-no-access-no-flags-change",
+      "latency": 7,
+      "instructions": 10,
+      "status": "pass"
+    },
+    {
+      "name": "rep-movsw-df-source-override-es-fixed-wrap",
+      "latency": 7,
+      "instructions": 1,
+      "status": "pass"
+    },
+    {
+      "name": "repe-cmps-mismatch-repne-scas-match",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "rep-interrupt-complete-element-and-restart-prefix",
+      "latency": 7,
+      "instructions": 2,
+      "status": "pass"
+    },
+    {
+      "name": "stream-rep-prefix-expires-before-adjacent-string",
+      "latency": 0,
+      "cases": 60,
+      "status": "pass"
+    },
+    {
+      "name": "stream-write-read-ahead-prefix-and-dependencies",
+      "latency": 0,
+      "status": "pass"
+    },
+    {
+      "name": "stream-sti-shadow-intr-iret-hlt",
+      "latency": 0,
+      "status": "pass"
+    },
+    {
+      "name": "stream-mov-ss-shadow-nmi-and-iret",
+      "latency": 0,
+      "status": "pass"
+    },
+    {
+      "name": "stream-tf-sampling-and-iret",
+      "latency": 0,
+      "status": "pass"
+    },
+    {
+      "name": "stream-rep-prefix-expires-before-adjacent-string",
+      "latency": 1,
+      "cases": 60,
+      "status": "pass"
+    },
+    {
+      "name": "stream-write-read-ahead-prefix-and-dependencies",
+      "latency": 1,
+      "status": "pass"
+    },
+    {
+      "name": "stream-sti-shadow-intr-iret-hlt",
+      "latency": 1,
+      "status": "pass"
+    },
+    {
+      "name": "stream-mov-ss-shadow-nmi-and-iret",
+      "latency": 1,
+      "status": "pass"
+    },
+    {
+      "name": "stream-tf-sampling-and-iret",
+      "latency": 1,
+      "status": "pass"
+    },
+    {
+      "name": "stream-rep-prefix-expires-before-adjacent-string",
+      "latency": 7,
+      "cases": 60,
+      "status": "pass"
+    },
+    {
+      "name": "stream-write-read-ahead-prefix-and-dependencies",
+      "latency": 7,
+      "status": "pass"
+    },
+    {
+      "name": "stream-sti-shadow-intr-iret-hlt",
+      "latency": 7,
+      "status": "pass"
+    },
+    {
+      "name": "stream-mov-ss-shadow-nmi-and-iret",
+      "latency": 7,
+      "status": "pass"
+    },
+    {
+      "name": "stream-tf-sampling-and-iret",
+      "latency": 7,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 0,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": false,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 0,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": true,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 1,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": false,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 1,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": true,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 7,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": false,
+      "status": "pass"
+    },
+    {
+      "name": "continuous-100-iteration-loop-with-intr-iret-hlt",
+      "latency": 7,
+      "instructions": 206,
+      "interrupt_entries": 1,
+      "streaming": true,
+      "status": "pass"
+    }
+  ],
+  "build_result_sha256": "dae0e04e76f8377582fad82f99e27fe78d7dee3fa36f320e66f741fe9d2d3a53",
+  "source_sha256": {
+    "rtl/cpu/pc1512_8086_queue.sv": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+    "rtl/cpu/pc1512_8086_biu.sv": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+    "rtl/cpu/pc1512_8086_eu.sv": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+    "rtl/cpu/pc1512_8086_minimal.sv": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+    "sim/cpu_eu_bridge.cpp": "718d27d13ce29dd32e276821fad8aebd56a64e7dd6759d075af0ad0909888497",
+    "tools/cpu_eu.py": "bc13a0f025e92b796c5cea07b8342339f1821a59e24598df36c98b01d04e53de",
+    "tools/cpu_eu_data.py": "4029efcac89dd74defef339b4906b8e5e2b8714559b85c3f90834bcffdcd55e0",
+    "tools/cpu_eu_alu.py": "52cad2cdcd60e703e0599e32f56099782968774e4e7561300238da4016a510e1",
+    "tools/cpu_eu_transfer.py": "c7689d0e5a6909b45869bcc08694f3857de7dc1fbb37afce86086f0cf5de4155",
+    "tools/cpu_eu_stack.py": "69ad8a83f794e9616ffbbce9b3ccab5270da02c8dd15684695134f9e7918b8c3",
+    "tools/run_cpu_eu.py": "8cab06319e5e642f00fbe86405734498257907e7c352c794eee70cc1a8e3ce35",
+    "tools/cpu_common.py": "efe036d964fb7ad91e73d4a86501f8efab353fdca2640bbfc11938a98eed0f34",
+    "tools/cpu_eu_interrupt.py": "8fee900f78c239f71e1763f7e7358e27642b4d3ded3682d987edd13f485c28a1",
+    "tools/cpu_eu_strings.py": "4721b23d5d0030504b8df17f4c8ac298c20e32461cae08b36006ad0df65b751a",
+    "tools/cpu_eu_stream.py": "2f310036fb48e354a8ee1b1589d1fbfd55dfa6c5719ed3f15e283edb4a0cf894",
+    "tools/cpu_eu_timing.py": "cc2f8def69023f0d8f328ded80da4ab57eb6bdf35b47608fbfc90e905211d302",
+    "tools/cpu_transport.py": "a5af2df1144873dc2777c65506b2531aaa1277c7ea398b777a08a4cfb174b767",
+    "verification/8086/sources.json": "0dec99575ef285ee8d1595e2a5ff3c3d80f4babb2c10c574231f4e98aa475358"
+  },
+  "executable_sha256": "02b4cbdb8b2eed5b524483914a55a43f7df61e2791161ce2fbb76fee1999d76f",
+  "reused_build_only": true,
+  "prior_run_input_preflight_failed": true,
+  "conformance": [
+    {
+      "kind": "original minimal EU+BIU CPU instruction conformance",
+      "latency": 0,
+      "cases": 20000,
+      "opcodes": {
+        "00": 2000,
+        "29": 2000,
+        "33": 2000,
+        "74": 2000,
+        "A1": 2000,
+        "A4": 2000,
+        "88": 2000,
+        "89": 2000,
+        "8A": 2000,
+        "8B": 2000
+      },
+      "instruction_ticks": 1487085,
+      "instructions_retired": 20000,
+      "comparison_failures": 0,
+      "failures": [],
+      "queue_mode": "cold fetch from initial RAM",
+      "layers": {
+        "architecture": {
+          "pass": 20000
+        },
+        "operand_bytes": {
+          "pass": 20000
+        },
+        "bus_cycles": {
+          "not-run": 20000
+        },
+        "queue_reads": {
+          "not-run": 20000
+        },
+        "trace": {
+          "not-run": 20000
+        }
+      },
+      "layers_claimed": [
+        "architecture",
+        "operand_bytes"
+      ],
+      "physical_trace_claimed": false
+    },
+    {
+      "kind": "original minimal EU+BIU CPU instruction conformance",
+      "latency": 1,
+      "cases": 20000,
+      "opcodes": {
+        "00": 2000,
+        "29": 2000,
+        "33": 2000,
+        "74": 2000,
+        "A1": 2000,
+        "A4": 2000,
+        "88": 2000,
+        "89": 2000,
+        "8A": 2000,
+        "8B": 2000
+      },
+      "instruction_ticks": 1672504,
+      "instructions_retired": 20000,
+      "comparison_failures": 0,
+      "failures": [],
+      "queue_mode": "cold fetch from initial RAM",
+      "layers": {
+        "architecture": {
+          "pass": 20000
+        },
+        "operand_bytes": {
+          "pass": 20000
+        },
+        "bus_cycles": {
+          "not-run": 20000
+        },
+        "queue_reads": {
+          "not-run": 20000
+        },
+        "trace": {
+          "not-run": 20000
+        }
+      },
+      "layers_claimed": [
+        "architecture",
+        "operand_bytes"
+      ],
+      "physical_trace_claimed": false
+    },
+    {
+      "kind": "original minimal EU+BIU CPU instruction conformance",
+      "latency": 7,
+      "cases": 20000,
+      "opcodes": {
+        "00": 2000,
+        "29": 2000,
+        "33": 2000,
+        "74": 2000,
+        "A1": 2000,
+        "A4": 2000,
+        "88": 2000,
+        "89": 2000,
+        "8A": 2000,
+        "8B": 2000
+      },
+      "instruction_ticks": 2845624,
+      "instructions_retired": 20000,
+      "comparison_failures": 0,
+      "failures": [],
+      "queue_mode": "cold fetch from initial RAM",
+      "layers": {
+        "architecture": {
+          "pass": 20000
+        },
+        "operand_bytes": {
+          "pass": 20000
+        },
+        "bus_cycles": {
+          "not-run": 20000
+        },
+        "queue_reads": {
+          "not-run": 20000
+        },
+        "trace": {
+          "not-run": 20000
+        }
+      },
+      "layers_claimed": [
+        "architecture",
+        "operand_bytes"
+      ],
+      "physical_trace_claimed": false
+    }
+  ]
+}

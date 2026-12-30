@@ -1,0 +1,92 @@
+{
+  "schema": "palim8086-modrm-promotion-v1",
+  "date": "2026-11-12",
+  "previous_revision": "27b46417d5e5445dfe301392a2938496ca801055",
+  "previous_EU_LF_sha256": "c8d0dab49e2a0c857e74a4d2e212c7a75309ac1c2bc7cdd825aabce5eeb854b4",
+  "promoted_EU_LF_sha256": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+  "qualified_PC1512_consumer_CRLF_sha256": "083af156a20e0860861cd40c503c11d29f9a56d50ce905636aba3a0b46f3642e",
+  "origin": "PC1512 FPGA MIT consumer ModR/M selector optimization; existing PC1640 arithmetic and BRANCH_FILL retained",
+  "READY_policy_promoted": false,
+  "EU_edits": [
+    {
+      "start": 186,
+      "old": [
+        "    wire [15:0] shift_input=inline_shift ? (alu_word ? gpr[queue_byte[2:0]] : {8'b0,byte_register(queue_byte[2:0],byte_registers)}) : destination_value;\n"
+      ],
+      "new": [
+        "    wire [15:0] shift_input=inline_shift ? (modrm_rm_value) : destination_value;\n"
+      ]
+    },
+    {
+      "start": 228,
+      "old": [
+        "    wire [63:0] byte_registers={gpr[3],gpr[2],gpr[1],gpr[0]};\n"
+      ],
+      "new": [
+        "    // A byte uses AX..BX; the high bit selects the half, not the word.\n",
+        "    wire [15:0] modrm_reg_word=gpr[{alu_word && queue_byte[5],queue_byte[4:3]}];\n",
+        "    wire [15:0] modrm_rm_word=gpr[{alu_word && queue_byte[2],queue_byte[1:0]}];\n",
+        "    wire [15:0] modrm_reg_value=alu_word ? modrm_reg_word :\n",
+        "        {8'b0,queue_byte[5] ? modrm_reg_word[15:8] : modrm_reg_word[7:0]};\n",
+        "    wire [15:0] modrm_rm_value=alu_word ? modrm_rm_word :\n",
+        "        {8'b0,queue_byte[2] ? modrm_rm_word[15:8] : modrm_rm_word[7:0]};\n",
+        "    wire [15:0] modrm_mov_value=opcode[1] ? modrm_rm_value : modrm_reg_value;\n"
+      ]
+    },
+    {
+      "start": 232,
+      "old": [
+        "    function automatic [7:0] byte_register(input [2:0] code,input [63:0] registers);\n",
+        "        reg [5:0] bit_index;\n",
+        "        begin\n",
+        "            bit_index={code[1:0],4'b0000}+(code[2] ? 6'd8 : 6'd0);\n",
+        "            byte_register=registers[bit_index +: 8];\n",
+        "        end\n",
+        "    endfunction\n"
+      ],
+      "new": []
+    },
+    {
+      "start": 623,
+      "old": [
+        "                    source_value<=group_incdec ? 16'd1 : (alu_word ? gpr[queue_byte[5:3]] : {8'b0,byte_register(queue_byte[5:3],byte_registers)});\n",
+        "                    destination_value<=alu_word ? gpr[queue_byte[5:3]] : {8'b0,byte_register(queue_byte[5:3],byte_registers)};\n"
+      ],
+      "new": [
+        "                    source_value<=group_incdec ? 16'd1 : (modrm_reg_value);\n",
+        "                    destination_value<=modrm_reg_value;\n"
+      ]
+    },
+    {
+      "start": 646,
+      "old": [
+        "                            destination_value<=alu_word ? gpr[queue_byte[2:0]] : {8'b0,byte_register(queue_byte[2:0],byte_registers)};\n",
+        "                        else source_value<=alu_word ? gpr[queue_byte[2:0]] : {8'b0,byte_register(queue_byte[2:0],byte_registers)};\n"
+      ],
+      "new": [
+        "                            destination_value<=modrm_rm_value;\n",
+        "                        else source_value<=modrm_rm_value;\n"
+      ]
+    },
+    {
+      "start": 654,
+      "old": [
+        "                            else if(alu_word) gpr[opcode[1] ? queue_byte[5:3] : queue_byte[2:0]]<=gpr[opcode[1] ? queue_byte[2:0] : queue_byte[5:3]];\n"
+      ],
+      "new": [
+        "                            else if(alu_word) gpr[opcode[1] ? queue_byte[5:3] : queue_byte[2:0]]<=modrm_mov_value;\n"
+      ]
+    },
+    {
+      "start": 656,
+      "old": [
+        "                                gpr[{1'b0,(opcode[1] ? queue_byte[4:3] : queue_byte[1:0])}][15:8]<=byte_register(opcode[1] ? queue_byte[2:0] : queue_byte[5:3],byte_registers);\n",
+        "                            else gpr[{1'b0,(opcode[1] ? queue_byte[4:3] : queue_byte[1:0])}][7:0]<=byte_register(opcode[1] ? queue_byte[2:0] : queue_byte[5:3],byte_registers);\n"
+      ],
+      "new": [
+        "                                gpr[{1'b0,(opcode[1] ? queue_byte[4:3] : queue_byte[1:0])}][15:8]<=modrm_mov_value[7:0];\n",
+        "                            else gpr[{1'b0,(opcode[1] ? queue_byte[4:3] : queue_byte[1:0])}][7:0]<=modrm_mov_value[7:0];\n"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema": "palim8086-area-qualification-v1",
+  "date": "2026-10-28",
+  "base_component_commit": "78c7159ba67b432c6bea1cb97dd1a75822f4e87f",
+  "code_commit": "43398a9a7764f2182a7f2ea0a4064803ef6d5041",
+  "optimized_EU_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054",
+  "unit_tests": 45,
+  "arithmetic": {
+    "passed": true,
+    "checks": 2524288,
+    "byte_ALU_cases": 262144,
+    "word_EA_random_cases": 1000000,
+    "string_stride_cases": 262144
+  },
+  "SST": {
+    "cases": 36000,
+    "files": [
+      "00",
+      "29",
+      "33",
+      "74",
+      "A1",
+      "A4"
+    ],
+    "latencies": [
+      0,
+      1,
+      7
+    ],
+    "directed_records": 144,
+    "CMOS_P80C86A2_not_NMOS_silicon": true
+  },
+  "isolated_pin_cases": 468,
+  "normalized_source_proof": {
+    "passed": true,
+    "component_tested": true,
+    "normalization_only": true,
+    "proof": "Exact LF-normalized bytes equal for each compiled CPU input; LF production arithmetic and isolated bank independently pass",
+    "compiled_CPU_inputs": [
+      {
+        "file": "rtl/cpu/pc1512_8086_biu.sv",
+        "snapshot_sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "current_sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_eu.sv",
+        "snapshot_sha256": "cb269c5013ff1a3e5422f70a50a7ab7335a8e305bdd14424e06abb152ab5812f",
+        "current_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054",
+        "raw_equal": false
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_minimal.sv",
+        "snapshot_sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "current_sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_queue.sv",
+        "snapshot_sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "current_sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_biu.sv",
+        "snapshot_sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "current_sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_eu.sv",
+        "snapshot_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054",
+        "current_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_frontend.sv",
+        "snapshot_sha256": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+        "current_sha256": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_inputs.sv",
+        "snapshot_sha256": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+        "current_sha256": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_isolated.sv",
+        "snapshot_sha256": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3",
+        "current_sha256": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_maximum.sv",
+        "snapshot_sha256": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+        "current_sha256": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_minimal.sv",
+        "snapshot_sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "current_sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8086_queue.sv",
+        "snapshot_sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "current_sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8284.sv",
+        "snapshot_sha256": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+        "current_sha256": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+        "raw_equal": true
+      },
+      {
+        "file": "rtl/cpu/pc1512_8288.sv",
+        "snapshot_sha256": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+        "current_sha256": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+        "raw_equal": true
+      }
+    ],
+    "SST_comparisons": 36000,
+    "directed": 144,
+    "steps": [
+      {
+        "name": "arithmetic-lf",
+        "exit_code": 0,
+        "log_sha256": "26f31feffe2683a3925fa4f46ddb4dee44134bf9fb2d734c55cb6c7fcce149e5"
+      },
+      {
+        "name": "export-final",
+        "exit_code": 0,
+        "log_sha256": "63ac3a947d93870b1dd399fd08d3f656256c0d8c68928003c008f0902efd66b0"
+      }
+    ]
+  },
+  "PC1640_consumer": {
+    "native_top": "pc1512_8086_isolated, unchanged existing PC1640 pin interface",
+    "CPU_trace_and_observation_equivalence": {
+      "identical_trace_and_observation_files": 66,
+      "SST_cases": 12000,
+      "directed_records": 141,
+      "waits": [
+        0,
+        1,
+        7
+      ],
+      "architectural_operand_and_actual_clock_trace_bytes_unchanged": true,
+      "not_a_new_complete_timing_or_physical_qualification": true
+    },
+    "platform_observation_identical": true,
+    "native_configuration": "CPU8MHz/service48MHz, 640KiB/parity, PEGA1A/font cache, A360/B720/HD20/DMA3/IRQ5, EMS2MiB, AdLib/Covox, SPI loader and VGA/TV conversion",
+    "fit": "Quartus21.1 EP4CE22F17C8 physical pins, Area/On seed7 Standard Fit",
+    "unoptimized_shared_CPU_LE": 21964,
+    "optimized_shared_CPU_LE": 21871,
+    "LE_saved": 93,
+    "free_LE": 449,
+    "M9K": 64,
+    "registers": 6697,
+    "RBF_identical_to_previous_qualified_PC1640": true,
+    "RBF_sha256": "dfbc0492d49e3311047b5f6e6960869cc5f9adba6aad496a007a6eaef5015ca5",
+    "known_external_SPI_setup_ns": [
+      -1.369,
+      -0.835,
+      0.996
+    ],
+    "timing_passed": false,
+    "trial_eligible": true,
+    "new_full_DOS_boot_run": false,
+    "board_programmed": false
+  },
+  "limits": [
+    "No new complete SST timing or CoreMach comparison",
+    "No physical silicon or board qualification",
+    "Source line-ending normalization is recorded separately from RTL behavior"
+  ],
+  "normalized_PC1640_source_bytes_equal": true
+}

@@ -1,0 +1,17 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+# Original inputs retain exact byte hashes, including their line endings.
+rtl/** -text
+sim/** -text
+verification/** -text
+LICENSE -text
+LICENSES/** -text
+tools/** -text
+evidence/** -text
+
+# Keep reviewed source inventories stable on Windows clones.
+component.json text eol=lf
+# Root records, including those added by the release repository.
+/*.json text eol=lf
+.gitattributes text eol=lf

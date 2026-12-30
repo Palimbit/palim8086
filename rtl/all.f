@@ -1,0 +1,11 @@
+rtl/cpu/palim8086_queue.sv
+rtl/cpu/palim8086_biu.sv
+rtl/cpu/palim8086_eu.sv
+rtl/cpu/palim8086_eu_compact.sv
+rtl/cpu/palim8086_minimal.sv
+rtl/cpu/palim8288.sv
+rtl/cpu/palim8086_maximum.sv
+rtl/cpu/palim8284.sv
+rtl/cpu/palim8086_inputs.sv
+rtl/cpu/palim8086_frontend.sv
+rtl/cpu/palim8086_isolated.sv

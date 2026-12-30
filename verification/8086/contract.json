@@ -1,0 +1,40 @@
+{
+  "schema": "pc1512-cpu-contract-v1",
+  "revision": 1,
+  "target": {"machine": "Amstrad PC1512", "cpu": "Intel 8086-2", "mode": "maximum", "clock_hz": 8000000, "queue_bytes": 6, "address_bits": 20, "data_bits": 16},
+  "decision": {"preferred_experiment": "own-8086", "fallback_experiment": "z8086", "production_cpu_selected": false},
+  "scope": "standalone CPU verification; no VDU or SDRAM connection",
+  "boundaries": {
+    "architecture": "after one complete instruction, before the next instruction executes",
+    "sst_trace": "physical F-to-next-F capture window; QS describes the preceding clock",
+    "clock": "one tick = one 8086 clock, 125 ns at target; host service clocks are separate"
+  },
+  "layers": ["architecture", "operand_bytes", "bus_cycles", "queue_reads", "trace"],
+  "layer_results": ["pass", "fail", "not-run"],
+  "transport": {
+    "protocol": "pc1512-cpu-case-v1 JSON Lines input; pc1512-cpu-observation-v1 JSON Lines output",
+    "request_identity": "response must echo id and source.test_hash",
+    "isolation": "fresh reset/state and deterministic memory per case; no previous-case state",
+    "transaction": "one acceptance and one completion per id, in order; no pulse-only request assumption",
+    "stall": "accepted address, kind, lane enables and write data remain stable until completion; at most one side effect",
+    "reset": "cancel outstanding completion without stale response; restore specified reset registers/control/queue; do not invent reset values for unspecified GPRs",
+    "memory_backend": "synthetic byte-addressed 1 MiB, default zero; no VDU/SDRAM interfaces"
+  },
+  "required_observations": ["architectural IP distinct from fetch IP", "registers and FLAGS", "all operand reads and writes including extra writes", "T1 latched address/A0/BHE#", "queue FIRST/SUBSEQUENT/EMPTY and queue contents", "T1/T2/T3/Tw/T4 and clock indices", "interrupt entry and both INTA windows", "LOCK and bus ownership"],
+  "gates": [
+    {"id": "reset", "required": "cold and warm reset: FFFF:0000, DS/ES/SS=0, FLAGS read image F002h, queue/control empty; no pre-reset reply; unspecified GPRs are not compared"},
+    {"id": "lanes", "required": "even word one cycle; odd word high-byte then low-byte next address; byte lanes and 20-bit/16-bit IO wrap"},
+    {"id": "ready", "required": "READY schedules 0/1/7 waits with stable transaction and exactly one side effect; stalls do not create CPU progress"},
+    {"id": "queue", "required": "six usable bytes, odd initial fetch, demand/prefetch arbitration, flush, IP wrap and self-modifying code"},
+    {"id": "interrupts", "required": "TF, NMI edge, INTR/IF, STI and SS shadows separately, HLT wake, REP restart address and remaining CX; Intel expectations requalified"},
+    {"id": "ownership", "required": "maximum-mode RQ/GT arbitration, locked sequences, two INTA cycles and DMA exclusion; board request bridge specified separately"},
+    {"id": "coprocessor", "required": "TEST/WAIT and ESC/8087 interaction before optional FPU fidelity can be claimed"},
+    {"id": "implementation", "required": "independent EU/BIU, no imported Intel microcode; provenance review for all reused source"}
+  ],
+  "references": {
+    "machine": "canonical pc1512 manifest hardware.cpu_bus and preserved Amstrad service documentation",
+    "coremach_commit": "2000735976cd1ec569be7fa00b05b71ca9c7e143",
+    "sst8086_commit": "e71c68d215a6bb8c356bd4cb3842de3bef345ca9",
+    "sst_specimen": "Intel P80C86A-2 CMOS with 8288; physical reference distinct from documented PC1512 8086-2"
+  }
+}

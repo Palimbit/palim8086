@@ -1,0 +1,14 @@
+{
+  "schema": "palimbit-pc1640-decode-sharing-v1",
+  "date": "2026-11-12",
+  "upstream_main": "d74cf7cdd9295b0f3906380972a772b37fde4a43",
+  "source_profile": "PC1640 qualified SiDi source, CPU8/cache4/SDRAM96",
+  "source_EU_sha256": "e88ecbd21be00e41c5df8530797c8867da55ed37b4f3b2f12c5ff753a0c7b347",
+  "upstream_EU_sha256": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+  "production_license": "MIT, existing authorship retained",
+  "state_or_cycles_added": false,
+  "READY_changed": false,
+  "BRANCH_FILL_changed": false,
+  "scope": "Share the existing ModR/M word/byte read selectors with DECODE reads. Qualified PC1640 EU bytes retained exactly.",
+  "functional_and_fit_validation": "Pending combined consumer qualification; no physical claim."
+}

@@ -1,0 +1,15 @@
+/build/
+/private/
+/.dide/
+__pycache__/
+*.pyc
+*.vcd
+*.rom
+*.ROM
+*.bin
+*.img
+*.IMG
+*.rbf
+*.sof
+*.exe
+*.com

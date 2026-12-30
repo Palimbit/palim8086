@@ -1,0 +1,27 @@
+{
+  "schema": "pc1512-own-maximum-interface-v2",
+  "top": "palim8086_maximum",
+  "rtl_license": "original MIT; no foreign CPU/8288 RTL or microcode",
+  "clock_hz_probe": 8000000,
+  "signals": {
+    "AD": "16bit value and16bit OE; address T1,write data T2/T3/Tw/T4,read/INTA float",
+    "A19-16": "T1address,thenS6=0/S5=IF/S4S3=ES00,SS01,CS-or-none10,DS11",
+    "BHE/S7": "T1 low selects upper bank; first INTA T1 low; afterT1 prototypeS7=1",
+    "S2S1S0": "INTA000,IOR001,IOW010,HALT011,CODE100,MEMR101,MEMW110,PASV111; preview during precedingT4/Ti",
+    "QS": "registered00none,01first,10empty/flush,11subsequent; continues during grants",
+    "READY": "Externally synchronized high sampled on falling CLK at T3/Tw; later changes cannot complete retroactively; low inserts Tw",
+    "LOCK": "Pin first INTA T2 to second T2, prefix/memoryXCHG as before; logical pair reservation inhibits grants and CODE through second INTA completion",
+    "RQGT": "two active-low input lines and open-drain grant enables; request/grant/release pulses;RQ0priority;held owner cannot be preempted;OEs and8288commands disabled whilegranted; late T3/Tw requests defer same T4; explicit dead clock after returned bus",
+    "8288": "separate module samples only physicalstatus on fallingedge; independentT1/T2/T3/Tw/T4 sequencer,normalwrite beginsT3,advancedwriteT2,reads/INTAT2,commands endT4;CEN/AEN gates"
+  },
+  "verification": "external devices latch only ALE/AD/BHE and use only8288commands/AD to execute guest memory and IO; logical probes are assertion-only",
+  "limits": [
+    "Digital state/half-clock model only; no electrical/pin qualification",
+    "8288 system-bus mode only; IOB/MCE/PDEN excluded",
+    "No external8087 arithmetic",
+    "No FPGA board programming,VDU/SDRAM integration or productionCPU selection",
+    "Synchronous shell requires qualified inputs; separate frontend implements FPGA CDC policy, not an analog NMOS aperture"
+  ],
+  "z8086_fallback_retained": true,
+  "clock_duty_probe": "33.333 percent, high41.667ns at8MHz"
+}

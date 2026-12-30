@@ -1,0 +1,93 @@
+{
+  "schema": "palimbit-lint-cleanup-v1",
+  "date": "2026-11-19",
+  "baseline_revision": "a2c6b923e5b34271bf432676907733c06097a869",
+  "verilator": "5.050",
+  "lint": {
+    "before_warnings_isolated_top": 84,
+    "after_warnings": 0,
+    "tops": [
+      "palim8086_minimal",
+      "palim8086_maximum",
+      "palim8086_frontend",
+      "palim8086_isolated",
+      "palim8284",
+      "palim8288"
+    ]
+  },
+  "changes": {
+    "explicit_widths": "wait_clocks arguments and the MICRO_WAIT decrement use 10-bit constants; ea_clocks results are zero-extended explicitly",
+    "multiply": "negated product is a named 32-bit wire; its halves are selected explicitly",
+    "divide": "math_remainder and division_remainder drop a seventeenth bit that was never read",
+    "inputs": "RECOVERY_CLOCKS is bit-selected to the four-bit counter; the existing simulation guard already rejects values outside 1..15",
+    "waivers": {
+      "UNUSEDSIGNAL": "palim8086_maximum: CPU observation outputs kept for hosts and verification",
+      "SYNCASYNCNET": "palim8284: power_reset is synchronous for the EFI divider and asynchronous for READY/RESET, as in the device"
+    }
+  },
+  "functional_evidence": {
+    "observations_byte_identical_to_pre_change_run": [
+      "SST EU observations at latencies 0, 1 and 7 (opcodes 00, 29, 33, 74, A1, A4)",
+      "branch-fill observations",
+      "Jcc-suspend observations"
+    ],
+    "SST_comparisons": {
+      "00,29,33,74,A1,A4 x latencies 0,1,7": 36000,
+      "F6.4-F6.7,F7.4-F7.7,D4,D5 x latencies 0,1,7": 60000,
+      "failures": 0
+    },
+    "timing_suite_00_A1": {
+      "cases": 4000,
+      "exact": 4000
+    },
+    "directed_pin_scenarios": {
+      "cases": 468,
+      "failures": 0
+    },
+    "branch_fill_cases": 36,
+    "jcc_chains": 128,
+    "maximum_frontend_biu_runners": "pass",
+    "negative_reset_recovery_detected": true,
+    "unit_tests": 45
+  },
+  "quartus_21_1_lite_EP4CE22F17C8_virtual_pins": {
+    "palim8086_minimal": {
+      "before": {
+        "logic_elements": 8437,
+        "registers": 1031,
+        "fmax_MHz": 26.77
+      },
+      "after": {
+        "logic_elements": 8420,
+        "registers": 1031,
+        "fmax_MHz": 27.35
+      }
+    },
+    "palim8086_maximum": {
+      "before": {
+        "logic_elements": 8543,
+        "registers": 1055,
+        "fmax_MHz": 24.92
+      },
+      "after": {
+        "logic_elements": 8562,
+        "registers": 1055,
+        "fmax_MHz": 23.63
+      }
+    },
+    "palim8086_isolated": {
+      "after": {
+        "logic_elements": 8497,
+        "registers": 1072,
+        "note": "ad hoc project, map and fit only; no timing analysis"
+      }
+    },
+    "note": "Register counts are unchanged; logic-element and Fmax differences are within fitter variation and are not an area or speed claim."
+  },
+  "limits": [
+    "Lint is a source-quality check",
+    "No formal equivalence proof was run",
+    "Standalone probes; no board, pad or host-core timing",
+    "No hardware"
+  ]
+}

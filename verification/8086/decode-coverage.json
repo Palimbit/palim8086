@@ -1,0 +1,4460 @@
+{
+  "schema": "pc1512-8086-decode-coverage-v1",
+  "base_commit": "27cce0ff4cfd4142c96ddd4eb96e4b762d8a8c9a",
+  "executable_sha256": "8b1a600558dd2134861381fff97e29f409000e1e824e389854a05779bdf31b1a",
+  "source_sha256": {
+    "tools/cpu_coverage.py": "6b5395f96fe08bc2dc1fc5d6d917d5f118656472c876c9097bcecdeaa6e7dd56",
+    "tools/cpu_isolated.py": "b8c44452247035963c2f3ba4c24064abf5c52295845a78563d522c6e9528a4bf",
+    "rtl/cpu/pc1512_8086_eu.sv": "d7fc06a19e19aa2ced6991c22e95ab7cf44c52faf560a9ba985488456b2ab6cc"
+  },
+  "primary_bytes": 256,
+  "modrm_opcodes": 68,
+  "admission_cases": 17596,
+  "classification_counts": {
+    "documented-form": 15726,
+    "selected-alias": 790,
+    "prefix": 8,
+    "unsupported-local": 400,
+    "accepted-unqualified-encoding": 672
+  },
+  "queue_property_clocks": 631392,
+  "rows": [
+    {
+      "opcode": "00",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "00"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "01",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "01"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "02",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "02"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "03",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "03"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "04",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "04"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "05",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "05"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "06",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "06"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "07",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "07"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "08",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "08"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "09",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "09"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0A",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "0A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0B",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "0B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "0C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "0D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "0E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "0F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "10",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "10"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "11",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "11"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "12",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "12"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "13",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "13"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "14",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "14"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "15",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "15"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "16",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "16"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "17",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "17"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "18",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "18"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "19",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "19"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1A",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1B",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "1F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "1F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "20",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "20"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "21",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "21"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "22",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "22"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "23",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "23"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "24",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "24"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "25",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "25"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "26",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "27",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "27"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "28",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "28"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "29",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "29"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2A",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "2A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2B",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "2B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "2C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "2D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2E",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "2F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "2F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "30",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "30"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "31",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "31"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "32",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "32"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "33",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "33"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "34",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "34"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "35",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "35"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "36",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "37",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "37"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "38",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "38"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "39",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "39"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3A",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "3A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3B",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "3B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "3C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "3D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3E",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "3F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "3F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "40",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "40"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "41",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "41"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "42",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "42"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "43",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "43"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "44",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "44"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "45",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "45"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "46",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "46"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "47",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "47"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "48",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "48"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "49",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "49"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4A",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4B",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "4F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "4F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "50",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "50"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "51",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "51"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "52",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "52"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "53",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "53"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "54",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "54"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "55",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "55"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "56",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "56"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "57",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "57"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "58",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "58"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "59",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "59"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5A",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5B",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "5F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "5F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "60",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "60"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "61",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "61"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "62",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "62"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "63",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "63"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "64",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "64"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "65",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "65"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "66",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "66"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "67",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "67"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "68",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "68"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "69",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "69"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6A",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6B",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "6F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "6F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "70",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "70"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "71",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "71"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "72",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "72"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "73",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "73"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "74",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "74"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "75",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "75"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "76",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "76"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "77",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "77"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "78",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "78"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "79",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "79"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7A",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7B",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "7F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "7F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "80",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "80.0",
+        "80.1",
+        "80.2",
+        "80.3",
+        "80.4",
+        "80.5",
+        "80.6",
+        "80.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "81",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "81.0",
+        "81.1",
+        "81.2",
+        "81.3",
+        "81.4",
+        "81.5",
+        "81.6",
+        "81.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "82",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "selected-alias": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "82.0",
+        "82.1",
+        "82.2",
+        "82.3",
+        "82.4",
+        "82.5",
+        "82.6",
+        "82.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "83",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "83.0",
+        "83.1",
+        "83.2",
+        "83.3",
+        "83.4",
+        "83.5",
+        "83.6",
+        "83.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "84",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "84"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "85",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "85"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "86",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "86"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "87",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "87"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "88",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "88"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "89",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "89"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8A",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8B",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8B"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8C",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 128,
+        "selected-alias": 128
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8D",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 192,
+        "unsupported-local": 64
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8E",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 96,
+        "selected-alias": 160
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "8F",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 32,
+        "accepted-unqualified-encoding": 224
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "8F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "90",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "90"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "91",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "91"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "92",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "92"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "93",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "93"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "94",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "94"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "95",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "95"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "96",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "96"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "97",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "97"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "98",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "98"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "99",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "99"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9A",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "9A"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9B",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9C",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "9C"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9D",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "9D"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9E",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "9E"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "9F",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "9F"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A0",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A0"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A1",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A1"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A2",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A2"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A3",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A3"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A4",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A4"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A5",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A6",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A6"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A7",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A7"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A8",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "A9",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "A9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AA",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AB",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AC",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AD",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AD"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AE",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AE"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "AF",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "AF"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B0",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B0"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B1",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B1"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B2",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B2"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B3",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B3"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B4",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B4"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B5",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B6",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B6"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B7",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B7"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B8",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "B9",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "B9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BA",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BB",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BC",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BD",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BD"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BE",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BE"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "BF",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "BF"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C0",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C0"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C1",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C1"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C2",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C2"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C3",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C3"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C4",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 192,
+        "unsupported-local": 64
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C4"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C5",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 192,
+        "unsupported-local": 64
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C6",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 32,
+        "accepted-unqualified-encoding": 224
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C6"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C7",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 32,
+        "accepted-unqualified-encoding": 224
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C7"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C8",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "C9",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "C9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CA",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CB",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CC",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CD",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CD"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CE",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CE"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "CF",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "CF"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D0",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D0.0",
+        "D0.1",
+        "D0.2",
+        "D0.3",
+        "D0.4",
+        "D0.5",
+        "D0.6",
+        "D0.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D1",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D1.0",
+        "D1.1",
+        "D1.2",
+        "D1.3",
+        "D1.4",
+        "D1.5",
+        "D1.6",
+        "D1.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D2",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D2.0",
+        "D2.1",
+        "D2.2",
+        "D2.3",
+        "D2.4",
+        "D2.5",
+        "D2.6",
+        "D2.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D3",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D3.0",
+        "D3.1",
+        "D3.2",
+        "D3.3",
+        "D3.4",
+        "D3.5",
+        "D3.6",
+        "D3.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D4",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D4"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D5",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D6",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "selected-alias": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D6"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D7",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D7"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D8",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "D9",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "D9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DA",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DB",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DC",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DD",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DD"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DE",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DE"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "DF",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 256
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "DF"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E0",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E0"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E1",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E1"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E2",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E2"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E3",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E3"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E4",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E4"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E5",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E6",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E6"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E7",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E7"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E8",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "E9",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "E9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "EA",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "EA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "EB",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "EB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "EC",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "EC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "ED",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "ED"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "EE",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "EE"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "EF",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "EF"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F0",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F1",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F2",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F3",
+      "is_prefix": true,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "prefix": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F4",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [],
+      "native_CMOS_cases_previously_passed": 0,
+      "native_CMOS_coverage": "no standalone SST file; directed/alias coverage separate",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F5",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "F5"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F6",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "F6.0",
+        "F6.1",
+        "F6.2",
+        "F6.3",
+        "F6.4",
+        "F6.5",
+        "F6.6",
+        "F6.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F7",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 224,
+        "selected-alias": 32
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "F7.0",
+        "F7.1",
+        "F7.2",
+        "F7.3",
+        "F7.4",
+        "F7.5",
+        "F7.6",
+        "F7.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F8",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "F8"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "F9",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "F9"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FA",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FA"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FB",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FB"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FC",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FC"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FD",
+      "is_prefix": false,
+      "has_modrm": false,
+      "admission_forms": 1,
+      "classifications": {
+        "documented-form": 1
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FD"
+      ],
+      "native_CMOS_cases_previously_passed": 2000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FE",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 64,
+        "unsupported-local": 192
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FE.0",
+        "FE.1"
+      ],
+      "native_CMOS_cases_previously_passed": 4000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    },
+    {
+      "opcode": "FF",
+      "is_prefix": false,
+      "has_modrm": true,
+      "admission_forms": 256,
+      "classifications": {
+        "documented-form": 208,
+        "selected-alias": 32,
+        "unsupported-local": 16
+      },
+      "admission_failures": [],
+      "native_CMOS_files": [
+        "FF.0",
+        "FF.1",
+        "FF.2",
+        "FF.3",
+        "FF.4",
+        "FF.5",
+        "FF.6",
+        "FF.7"
+      ],
+      "native_CMOS_cases_previously_passed": 16000,
+      "native_CMOS_coverage": "previous architecture/operand/bus/queue/duration regression",
+      "architecture_all_modrm_proven": false,
+      "physical_NMOS_qualified": false
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "observations_sha256": "42f7da38883f74b6d247610365f6f453ce4426d2cb217dc96d5acedc3f7b2585",
+  "limits": [
+    "Admission means retires or explicitly reports local unsupported; no invented #UD",
+    "Accepted unqualified group encodings are prototype observations,not NMOS silicon claims",
+    "No blanket functional proof for all ModR/M or prefix combinations; native CMOS and directed evidence remain separate",
+    "646000 previous native cases retained only if exact CPU RTL hashes still match"
+  ],
+  "VDU_SDRAM_modified": false,
+  "production_CPU_selected": false,
+  "z8086_fallback_retained": true
+}

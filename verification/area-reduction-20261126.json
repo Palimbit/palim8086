@@ -1,0 +1,478 @@
+{
+  "schema": "palim8086-area-reduction-v1",
+  "date": "2026-11-26",
+  "state": "Functional simulation, synthesis figures and static timing of fits of the CPU alone. Nothing was tried on a board and no core that uses the CPU was built.",
+  "baseline": {
+    "revision": "18adb04",
+    "note": "main before this work. Every comparison below is with the rtl/cpu files of this revision."
+  },
+  "summary": {
+    "what": "The compact execution unit (COMPACT_EXECUTION_UNIT=1) takes less logic than it did, with the same results, the same number of clocks and the same bus cycles. No parameter was added and no behaviour depends on a new option.",
+    "standard_unit": "rtl/cpu/palim8086_eu.sv is byte for byte the file of the baseline; with the parameter at 0 the CPU is built from the same RTL as before.",
+    "compact_unit_after_synthesis": {
+      "before": {
+        "combinational_cells": 6444,
+        "registers": 1163
+      },
+      "after": {
+        "combinational_cells": 5902,
+        "registers": 1126
+      },
+      "standard_unit_for_comparison": {
+        "combinational_cells": 8059,
+        "registers": 1066
+      }
+    }
+  },
+  "files": {
+    "rtl/cpu/palim8086_eu.sv": "21a84c39889b52a7c3cd68bd7e75ef8088f7cc17cf056ba419ed0c8fa38c70fa",
+    "rtl/cpu/palim8086_eu_compact.sv": "47402dfb66b7ddfd57daba2ab9f5bc16d61f478b684eb6e0f4718a6940c2177a",
+    "tools/compact_eu.py": "796f7f80f6de6897afd50cd96a9c86125eac2726a1c10d49d9563f9733971aed",
+    "tools/reference_lockstep.py": "c09053c1503a0573b5bb09f5b5187396ba14ce0367fee7b91fad48e42563ab1e"
+  },
+  "rewrites_added_to_the_compact_unit": [
+    {
+      "rewrite": "The state register holds, during a wait, the state that follows it; a flag marks the wait. The register for that state is gone.",
+      "after": {
+        "combinational_cells": 6391,
+        "registers": 1126
+      }
+    },
+    {
+      "rewrite": "Each state of the one-hot register is tested by its own bit; a state that is never entered has no constant.",
+      "after": {
+        "combinational_cells": 6163,
+        "registers": 1126
+      }
+    },
+    {
+      "rewrite": "One negation each for the quotient and the remainder of a signed division, shared by the word and the byte form.",
+      "after": {
+        "combinational_cells": 6108,
+        "registers": 1126
+      }
+    },
+    {
+      "rewrite": "A byte write to a register carries its value in the low byte of the write port, so a result reaches the port in one form.",
+      "after": {
+        "combinational_cells": 5979,
+        "registers": 1126
+      }
+    },
+    {
+      "rewrite": "One negation of the accumulator and one of the operand for signed MUL and DIV and for NEG; one adder for the target of a relative jump or call.",
+      "after": {
+        "combinational_cells": 5902,
+        "registers": 1126
+      }
+    }
+  ],
+  "figures_note": "Combinational cells / registers of the CPU after synthesis: Quartus Prime Lite 21.1, EP4CE22F17C8, area optimisation, palim8086_isolated instantiated with the outputs a core does not use left open. The first and the third rewrite were first made in palim8086_eu.sv and measured there (standard unit 8,059 to 8,003 and to 7,944 cells); they were then moved into tools/compact_eu.py, which derives the same compact unit from the unchanged standard one.",
+  "method": {
+    "lockstep": "tools/reference_lockstep.py (--reference on run_cpu_eu.py, run_cpu_isolated.py and run_cpu_maximum.py): the top of this tree and the same top of the baseline, its modules renamed, in one Verilator simulation with the same inputs; all outputs compared on both edges of every clock and whenever they come to differ, from the first reset on. The first difference writes a file and ends the simulation. The test benches run unchanged on it, so every test is also this comparison.",
+    "each_step": "Each commit that changed the file of a unit was run this way before the next: the suite below and 100 cases of each vector file at hand at 0 and 7 wait states (52,000 cases), with the unit it changed (both units when the standard unit changed), and the controls. A unit whose file a commit left byte for byte as it was already run was not run again for that commit. Every run: 0 failures, no difference.",
+    "vectors": "SingleStepTests 8086 v1 at the commit pinned in verification/8086/sources.json, used as stimulus and expected results as the runners already do. 260 of its 323 opcode files were at hand; the other 63 (60-6F, 82.0-82.7, C0, C1, C8, C9, D1.0-D1.3, D1.5, D1.6, D2.0-D2.3, D2.6, D2.7, D3.1-D3.6, D6, D8-DF, E5, E7, ED, EE, EF, F6.1, F7.1, FF.7) were not fetched. Those instructions were run in lockstep by the decode matrix below, one case for each form."
+  },
+  "final_tree": {
+    "note": "Run on the tree of this record, each line with the standard unit and again with the compact unit, in lockstep with the baseline.",
+    "tests": {
+      "run_cpu_eu.py, opcodes 00,29,33,74,A1,A4, 2,000 vectors each, 0, 1 and 7 wait states": "36,000 comparisons with the vectors, 0 failures; 144 directed steps",
+      "run_cpu_timing_suite.py, the same six opcodes": "12,000 vectors exact in bus cycles, queue reads, queue-status clocks and duration",
+      "check_cpu_timing_fixtures.py": "9 captures, both fixture defects detected",
+      "check_cpu_nmos_bus_edges.py": "154 cases",
+      "check_cpu_nmos_closure.py": "123 cases",
+      "check_cpu_nmos_event_timing.py": "36 cases, bus costs as before",
+      "check_cpu_nmos_events.py": "360 cases",
+      "check_cpu_nmos_flag_edges.py": "66 cases",
+      "check_cpu_nmos_wait.py": "180 cases",
+      "run_cpu_isolated.py": "passed",
+      "check_cpu_isolated.py --only directed": "468 programs",
+      "check_branch_fill.py": "36 cases",
+      "check_jcc_suspend.py": "128 chains",
+      "run_cpu_maximum.py": "passed",
+      "run_cpu_eu.py, the 260 vector files at hand, 100 vectors each, 0 and 7 wait states": "52,000 comparisons, 0 failures",
+      "run_cpu_eu.py --reference-control": "a unit whose waits last one clock more is stopped by the comparison"
+    },
+    "results": {
+      "standard": "passed",
+      "compact": "passed"
+    },
+    "compact_unit_further": {
+      "arithmetic": "F6.3-F6.7, F7.3-F7.7, D4, D5 (NEG, MUL, IMUL, DIV, IDIV, AAM, AAD): 2,000 vectors each at 0, 1 and 7 wait states, 72,000 comparisons, 0 failures, no difference",
+      "relative_jumps": "70-7F, E0-E3, E8, E9, EB: 2,000 vectors each at 0, 1 and 7 wait states, 138,000 comparisons, 0 failures, no difference",
+      "decode_matrix": "tools/cpu_coverage.py on the lockstep executable of palim8086_isolated: every primary opcode byte with every ModR/M form, 17,596 forms, admission as before, no difference"
+    }
+  },
+  "negative_controls": {
+    "note": "Run on the tree of this record with the standard unit, where the mutations apply. Each passes only if the tests or the comparison detect it.",
+    "run_cpu_eu.py --negative": [
+      "compare-writes",
+      "drop-carry",
+      "exchange-writeback",
+      "ignore-segment",
+      "inc-carry",
+      "int-stack-order",
+      "invert-jcc",
+      "lea-reads",
+      "one-inta",
+      "push-sp-old",
+      "rep-ignore-zf",
+      "rep-prefix-leak",
+      "reverse-direction",
+      "word-carry"
+    ],
+    "run_cpu_isolated.py --negative": [
+      "address-drive",
+      "input-sync",
+      "queue-pop",
+      "ready-sync",
+      "reset-recovery"
+    ],
+    "run_cpu_maximum.py --negative": [
+      "ignore-hold",
+      "inta-bhe",
+      "inta-lock",
+      "invert-bhe",
+      "new-request-t4",
+      "no-ad",
+      "no-return-dead",
+      "ready-bypass",
+      "ready-direct-ignored",
+      "wrong-io-command"
+    ],
+    "comparison_controls": [
+      "lockstep-control (the two units of this tree)",
+      "--reference-control with the standard unit",
+      "--reference-control with the compact unit",
+      "--reference --negative word-carry",
+      "--reference --negative invert-jcc",
+      "--reference --negative one-inta",
+      "run_cpu_maximum.py --reference --negative ignore-hold"
+    ],
+    "all_detected": true,
+    "count": 36,
+    "repaired": "Three negative controls of run_cpu_eu.py (reverse-direction, push-sp-old, one-inta) no longer matched the source of the baseline and stopped on their own assertion; their strings were corrected first, and all 14 were detected on the baseline."
+  },
+  "static": {
+    "tools/compact_eu.py": "the committed compact unit is the derived one; nine rewrites",
+    "unit_tests": "63 pass",
+    "tools/check_lint.py": "clean, the three CPU tops with the parameter at 0 and at 1",
+    "recorded_checks": "tools/rename_record.py, tools/check_export.py and tools/check_release.py pass with verification/maintenance-20261126.json added."
+  },
+  "synthesis": {
+    "tool": "Quartus Prime Lite 21.1, area optimisation, the CPU as palim8086_isolated with unused outputs open; combinational cells (ALUTs on the Cyclone V) and registers of the CPU",
+    "EP4CE22F17C8": {
+      "standard_unit": {
+        "combinational_cells": 8059,
+        "registers": 1066
+      },
+      "compact_unit": {
+        "combinational_cells": 5902,
+        "registers": 1126
+      },
+      "compact_unit_of_the_baseline": {
+        "combinational_cells": 6444,
+        "registers": 1163
+      }
+    },
+    "5CSEBA6U23I7": {
+      "standard_unit": {
+        "combinational_cells": 5179,
+        "registers": 1065
+      },
+      "compact_unit": {
+        "combinational_cells": 4236,
+        "registers": 1126
+      },
+      "compact_unit_of_the_baseline": {
+        "combinational_cells": 5192,
+        "registers": 1164
+      },
+      "note": "After synthesis only; the compact unit measured here differs from the final file in its header comment alone."
+    }
+  },
+  "fit_and_static_timing": {
+    "note": "Not simulation and not a core. A test design holds the CPU between registers of a 48 MHz clock; the CPU clock is 8 MHz, made by the clock generator of palim8086_isolated from a 24 MHz input that is the 48 MHz clock divided by two, with the generated clocks declared. Unconstrained pins. EP4CE22F17C8, Quartus Prime Lite 21.1, one fit for each seed. The figure is the worst setup slack, over the three timing models, of the paths from the CPU clock to the 48 MHz clock, whose relation is 20.833 ns; they are the tightest paths of the design. It is a comparison between units in one test design, not the margin of any core.",
+    "standard_unit": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        4.344,
+        4.159,
+        4.07,
+        3.014,
+        4.373,
+        3.615,
+        3.103,
+        4.905,
+        3.284,
+        4.849
+      ],
+      "mean_ns": 3.972,
+      "standard_deviation_ns": 0.688,
+      "minimum_ns": 3.014,
+      "maximum_ns": 4.905,
+      "from_48MHz_to_cpu_clock_minimum_ns": 7.466,
+      "within_cpu_clock_minimum_ns": 27.577,
+      "logic_elements_of_the_test_design": [
+        8215,
+        8234
+      ]
+    },
+    "compact_unit": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        4.425,
+        4.43,
+        2.919,
+        3.223,
+        4.351,
+        3.716,
+        5.213,
+        3.59,
+        2.904,
+        3.887
+      ],
+      "mean_ns": 3.866,
+      "standard_deviation_ns": 0.746,
+      "minimum_ns": 2.904,
+      "maximum_ns": 5.213,
+      "from_48MHz_to_cpu_clock_minimum_ns": 6.989,
+      "within_cpu_clock_minimum_ns": 28.039,
+      "logic_elements_of_the_test_design": [
+        6075,
+        6098
+      ],
+      "note": "Fitted before the header comment of the file was reworded; the netlist is the one of the final file."
+    },
+    "compact_unit_of_the_baseline": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        1.818,
+        1.765,
+        2.172,
+        2.609,
+        2.763,
+        2.138,
+        2.441,
+        2.323
+      ],
+      "mean_ns": 2.254,
+      "standard_deviation_ns": 0.353,
+      "minimum_ns": 1.765,
+      "maximum_ns": 2.763,
+      "from_48MHz_to_cpu_clock_minimum_ns": 7.547,
+      "within_cpu_clock_minimum_ns": 26.24,
+      "logic_elements_of_the_test_design": [
+        6612,
+        6636
+      ]
+    },
+    "reading": "The compact unit of the baseline was about 1.7 ns slower than the standard unit on these paths: its state was compared as 81-bit values. With each state tested by its own bit the compact unit is level with the standard one: the spread between seeds is larger than their difference."
+  },
+  "standard_unit_left_unchanged": {
+    "why": "Four of the rewrites apply to the standard unit as well and were measured there in three combinations. They would save 1.0 to 1.6 % of its cells, and in the fits the mean of the worst slack of the paths above was lower with each, in the same test design and through paths of the same kind and depth:",
+    "baseline": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        4.344,
+        4.159,
+        4.07,
+        3.014,
+        4.373,
+        3.615,
+        3.103,
+        4.905,
+        3.284,
+        4.849
+      ],
+      "mean_ns": 3.972,
+      "standard_deviation_ns": 0.688,
+      "minimum_ns": 3.014,
+      "maximum_ns": 4.905,
+      "from_48MHz_to_cpu_clock_minimum_ns": 7.466,
+      "within_cpu_clock_minimum_ns": 27.577,
+      "logic_elements_of_the_test_design": [
+        8215,
+        8234
+      ]
+    },
+    "with_the_state_after_a_wait_in_the_state_register_and_the_signed_results": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        3.315,
+        3.109,
+        3.564,
+        2.032,
+        3.045,
+        3.064,
+        2.94,
+        2.417,
+        3.446,
+        3.412
+      ],
+      "mean_ns": 3.034,
+      "standard_deviation_ns": 0.48,
+      "minimum_ns": 2.032,
+      "maximum_ns": 3.564,
+      "from_48MHz_to_cpu_clock_minimum_ns": 7.29,
+      "within_cpu_clock_minimum_ns": 27.283,
+      "logic_elements_of_the_test_design": [
+        8108,
+        8131
+      ],
+      "after_synthesis": {
+        "combinational_cells": 7944,
+        "registers": 1059
+      }
+    },
+    "with_the_signed_results_alone": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        4.645,
+        4.132,
+        3.646,
+        3.152,
+        3.456,
+        4.021,
+        2.71,
+        4.224,
+        3.603,
+        3.656
+      ],
+      "mean_ns": 3.724,
+      "standard_deviation_ns": 0.558,
+      "minimum_ns": 2.71,
+      "maximum_ns": 4.645,
+      "from_48MHz_to_cpu_clock_minimum_ns": 8.404,
+      "within_cpu_clock_minimum_ns": 27.549,
+      "logic_elements_of_the_test_design": [
+        8137,
+        8170
+      ],
+      "after_synthesis": {
+        "combinational_cells": 7978,
+        "registers": 1066
+      }
+    },
+    "with_the_signed_results_the_shared_negations_and_the_relative_adder": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cpu_clock_to_48MHz_worst_setup_slack_ns": [
+        3.499,
+        3.856,
+        2.71,
+        3.384,
+        2.514,
+        3.532,
+        3.975,
+        3.503,
+        3.578,
+        3.36
+      ],
+      "mean_ns": 3.391,
+      "standard_deviation_ns": 0.456,
+      "minimum_ns": 2.514,
+      "maximum_ns": 3.975,
+      "from_48MHz_to_cpu_clock_minimum_ns": 6.313,
+      "within_cpu_clock_minimum_ns": 27.717,
+      "logic_elements_of_the_test_design": [
+        8087,
+        8108
+      ],
+      "after_synthesis": {
+        "combinational_cells": 7927,
+        "registers": 1066
+      }
+    },
+    "simulation": "Each of these variants of the standard unit passed the same lockstep suite against the baseline; they were left out for timing, not for function.",
+    "conclusion": "Only the first difference, about 0.9 ns, is clear of the spread between seeds; the other two cannot be attributed to a rewrite with confidence. Either way a core that uses the standard unit gets exactly the logic it had, and a core that needs area sets the parameter."
+  },
+  "measured_and_not_adopted": [
+    "Writes to AX and DX through the shared write ports: 1 cell more after the byte form of the ports.",
+    "One adder for the stack pointer: 12 cells less, not taken for so little.",
+    "One decrement of CX shared by the string and loop instructions: no change.",
+    "Wait counts of the division as tables: 8 cells more.",
+    "One addition chain with the carry below bit 0 in the ALU: no change.",
+    "Synthesis option MUX_RESTRUCTURE off: several hundred cells more; on: no change."
+  ],
+  "not_done": [
+    "No physical test. The vectors come from a CMOS part; nothing here is a claim about the NMOS 8086.",
+    "No core was built with the changed unit: area and timing in a core are for the core to measure.",
+    "No simulation of a synthesised netlist: the repository has no flow for it, and tools/run_area_equivalence.py refuses palim8086_eu.sv against its recorded baseline, as noted on 2026-11-21.",
+    "63 of the 323 pinned vector files were not at hand (listed under method)."
+  ]
+}

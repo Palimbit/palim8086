@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "ModRM_programs": 4608,
+  "directed_programs": 468,
+  "EFI_half_edges_identical": true,
+  "negative_control_rejected": true,
+  "baseline_EU_sha256": "c8d0dab49e2a0c857e74a4d2e212c7a75309ac1c2bc7cdd825aabce5eeb854b4",
+  "cases_sha256": "76811969d1c18bb87db4cc026ce59222c5a2f8d33633ba63216589c93e3b18bf",
+  "host_sha256": "4350b79b833662819f5f4b6a097bced504697f866452f5d493b1916b942b9b5b",
+  "results": {
+    "baseline": {
+      "observations_sha256": "8f978567a89d7c4a56b64f1a377dcfa67f12ba2b194c5cfc6507236b5503427d",
+      "trace_sha256": "4a963182ddfacee3c7f511f252090816acd1a730e4c69be2c33f586580476647",
+      "trace_bytes": 576635760,
+      "protocol_failures": 0,
+      "RTL_sha256": {
+        "pc1512_8086_queue.sv": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "pc1512_8086_biu.sv": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "pc1512_8086_eu.sv": "c8d0dab49e2a0c857e74a4d2e212c7a75309ac1c2bc7cdd825aabce5eeb854b4",
+        "pc1512_8086_minimal.sv": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "pc1512_8288.sv": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+        "pc1512_8086_maximum.sv": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+        "pc1512_8284.sv": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+        "pc1512_8086_inputs.sv": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+        "pc1512_8086_frontend.sv": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+        "pc1512_8086_isolated.sv": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3"
+      },
+      "executable_sha256": "20f1d08fe389a8c97bc2475864730258c16007c6b293426fe2eaa2afcd98851a"
+    },
+    "candidate": {
+      "observations_sha256": "8f978567a89d7c4a56b64f1a377dcfa67f12ba2b194c5cfc6507236b5503427d",
+      "trace_sha256": "4a963182ddfacee3c7f511f252090816acd1a730e4c69be2c33f586580476647",
+      "trace_bytes": 576635760,
+      "protocol_failures": 0,
+      "RTL_sha256": {
+        "pc1512_8086_queue.sv": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "pc1512_8086_biu.sv": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "pc1512_8086_eu.sv": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+        "pc1512_8086_minimal.sv": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "pc1512_8288.sv": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+        "pc1512_8086_maximum.sv": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+        "pc1512_8284.sv": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+        "pc1512_8086_inputs.sv": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+        "pc1512_8086_frontend.sv": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+        "pc1512_8086_isolated.sv": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3"
+      },
+      "executable_sha256": "df9d56a0ad7ea5f3cfefc0b9801bc15bb810d6a1fd8da3d2b1a6ec1e02f56417"
+    },
+    "wrong-byte-half": {
+      "observations_sha256": "17bc565fb76f87b06da4f6c91ab91027f9d65282e542de8b52369f98f2bacfa1",
+      "trace_sha256": "7aa7bdae350c3621c7e84d47274c883a0bfb1399f402628d3809b8eb6174e90e",
+      "trace_bytes": 576635760,
+      "protocol_failures": 0,
+      "RTL_sha256": {
+        "pc1512_8086_queue.sv": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+        "pc1512_8086_biu.sv": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+        "pc1512_8086_eu.sv": "697ddeb2d1a8cad58858bf851b81d4cce06e6e0e839b263ee8a1370e6f2052c8",
+        "pc1512_8086_minimal.sv": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+        "pc1512_8288.sv": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+        "pc1512_8086_maximum.sv": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+        "pc1512_8284.sv": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+        "pc1512_8086_inputs.sv": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+        "pc1512_8086_frontend.sv": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+        "pc1512_8086_isolated.sv": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3"
+      },
+      "executable_sha256": "78b68d4b0fa250c06bc90063e7c4932f5b3df6e88d935bcfcc09e765a396e7a4"
+    }
+  },
+  "READY_board_policy_added": false,
+  "physical_tested": false
+}

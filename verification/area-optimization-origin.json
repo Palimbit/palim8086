@@ -1,0 +1,19 @@
+{
+  "schema": "palim8086-area-rewrite-origin-v1",
+  "date": "2026-10-28",
+  "base_component_commit": "78c7159ba67b432c6bea1cb97dd1a75822f4e87f",
+  "source_project": "pc1640-fpga",
+  "source_commit": "45e6a35",
+  "source_path": "rtl/cpu/pc1512_8086_eu.sv",
+  "source_sha256": "cb269c5013ff1a3e5422f70a50a7ab7335a8e305bdd14424e06abb152ab5812f",
+  "copy": "PC1640 qualified EU with CRLF normalized to LF; all normalized bytes identical",
+  "rewrites": [
+    "select EA operands before one adder",
+    "one 17-bit modular add/subtract chain with carry/borrow preserved",
+    "shared signed 16-bit string stride; DF and word width preserved"
+  ],
+  "other_difference": "equivalent decode_repeat_mode declaration moved with its existing comment; expression unchanged",
+  "license": "MIT; original CPU authorship retained",
+  "qualification": "Original PC1640 arithmetic/cycle proof retained; new component and system comparisons listed in evidence/area-20261028. No physical silicon timing claim.",
+  "export_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054"
+}

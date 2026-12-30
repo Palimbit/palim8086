@@ -1,0 +1,45 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-12-19",
+  "baseline_revision": "1347849",
+  "applies_after": "verification/maintenance-20261217.json",
+  "original_intake_records_unchanged": true,
+  "summary": "Documentation fixes before release 0.1.0: not-affiliated line, a broken licence pointer and stale placeholder-MIT wording. No RTL or behavioural change.",
+  "changes": {
+    "README.md": {
+      "before_sha256": "22597565895d8e317474ab90f3becc0ff5631f9233e113cfece97fa8e635a485",
+      "after_sha256": "89cd977db88ec5c34c2cb3388b07921bfd74e1f4bc0c449b98ff9f489e4a9058",
+      "reason": "Adds the line saying the project is not affiliated with or endorsed by Intel or Amstrad."
+    },
+    "verification/8086/PROVENANCE.md": {
+      "before_sha256": "2599caf4be742d209065151b4f7057b0d2fc424e747c3ec36b5391c172f17e6c",
+      "after_sha256": "bc0546da99e4263d40569a644c7b46f9e7c2c3fd510ccea0b9bac1a7d9f9ba69",
+      "reason": "Points at LICENSES/GPL-2.0-or-later.txt instead of a COPYING file that is not in the repository; describes the original RTL, bridges and fixtures as GPL-3.0-or-later instead of the placeholder MIT wording. Sources, revisions and the no-clean-room statement are unchanged."
+    },
+    "docs/modrm-selectors.md": {
+      "before_sha256": "29a52e726451b908c5f09daa28dffb0d932299c08fc9cb382f1606c742facc6d",
+      "after_sha256": "775cad84cd2ec7033623b1fc577a38166c6eca00ef24d8ccfb81406c97281d15",
+      "reason": "Drops the placeholder MIT label from the description of the PC1512 optimization."
+    },
+    "docs/pc1640-decode-sharing.md": {
+      "before_sha256": "6d2c04770f68d945e40f1777ee384399ac3f77db8416971b6d7caab384fc0a1b",
+      "after_sha256": "2bcace40edfb87df06d1188ef8d113ec5ab0c4b369bc0e599490f3ddf4bfca93",
+      "reason": "Drops the placeholder MIT label from the attribution sentence."
+    },
+    "docs/release-review.md": {
+      "before_sha256": "72b1d1f6fa033860c2e6bd274d17e4efa7c9f7e8b698d92851916ce1dedd48f9",
+      "after_sha256": "f8fe1e891fb7f02b946b1f470585796300a94536c770f38dbed7ca915e1e17bd",
+      "reason": "Drops the placeholder MIT label from the BRANCH_FILL fix."
+    },
+    "tools/check_modrm_equivalence.py": {
+      "before_sha256": "4cf7f4a24e0f180b5d077bf5f3ac2e9548e152c4ca8bf92c7cd023c11995e1ee",
+      "after_sha256": "2d8dc6633686d9db528d7f735f307967d054c9c66fa85965c1ce50fe9c6009f9",
+      "reason": "Docstring only: drops the placeholder MIT label from the origin of the laboratory."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "ef3f7a8983fbca1040b518915b8743ad6b4f7bfa7e730edc0fa72478937bccb2",
+      "after_sha256": "db72b01345996956f4aa1a42a6e75df834f8d6e67902c567c71a243d4e4ae729",
+      "reason": "Adds this manifest; historical records may be corrected by a later manifest that starts from their recorded hash."
+    }
+  }
+}

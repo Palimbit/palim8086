@@ -1,0 +1,44 @@
+{
+  "schema": "palim8086-shared-modrm-validation-v1",
+  "date": "2026-11-12",
+  "passed": true,
+  "production_EU_LF_sha256": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+  "ModRM_programs": 4608,
+  "directed_pin_programs": 468,
+  "half_edge_trace_bytes_compared": 576635760,
+  "EFI_half_edges_identical": true,
+  "negative_wrong_byte_half_detected": true,
+  "directed_EU_cases": 144,
+  "SST_cases": 60000,
+  "SST_cases_per_file": 2000,
+  "SST_latencies": [
+    0,
+    1,
+    7
+  ],
+  "SST_layers_claimed": [
+    "architecture",
+    "operand_bytes"
+  ],
+  "arithmetic_checks": 2524288,
+  "BRANCH_FILL_cases": 36,
+  "unit_tests": 45,
+  "unit_log_sha256": "7ad18db040c62a0fed747a650fafa69076a0ea2b027a3636a1fe226ecfca3481",
+  "results_sha256": {
+    "arithmetic.json": "7196249bbd60da942e54cdbc01e3da56b0aecb40295525e535c7c2279680f98c",
+    "branch-fill.json": "9a9eb00d28a5fa09ebf826897b7f1dfdc3ced1ca66f938fb13a82a8ab0a9d512",
+    "equivalence.json": "990fe040a7527c0ab22c53389d1befc925feb82e30f64b6682348c28bc627f63",
+    "eu-verified.json": "be7547824b773f827c44122e2625cf9a79c398061d0e95e5ef500d8dfaf1965b"
+  },
+  "READY_policy_promoted": false,
+  "physical_NMOS_tested": false,
+  "complete_consumer_fit": "belongs to PC1512 integration; no standalone area claim",
+  "prior_attempts": "eu/eu-r2 input-preflight failures preserved in build; eu-verified reuses only the exact compiled model and all hash-verified SST inputs",
+  "raw_results_sha256": {
+    "equivalence": "ae81d964ef37adaad50c09764f9da55e8abc86f290733d311fdb1b32386b20a3",
+    "eu-verified": "ca706b15506ede18c4dab878a85365d781522bb315652cab5d9a6fd9684c9a60",
+    "arithmetic": "af66a48d168b337cced8b89ae4c58d95f2e308bf7ec0ba63d7c4b02d8cd20322",
+    "branch-fill": "b3a50fbcbdc93a1e96126492dbf1adc0cb693898a796b40e186106a124f41370"
+  },
+  "source_evidence_line_endings": "LF; original emitted test files retained under build with raw hashes"
+}

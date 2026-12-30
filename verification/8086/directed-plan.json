@@ -1,0 +1,128 @@
+{
+  "schema": "pc1512-cpu-directed-plan-v2",
+  "meaning": "Scenario inventory with separate executed documented-model simulation and unqualified physical NMOS gates",
+  "default_status": "per-scenario gates; no blanket hardware qualification",
+  "scenarios": [
+    {
+      "id": "reset-cold-warm",
+      "gate": "reset",
+      "stimulus": "nonzero segments/FLAGS, partial fetch/operand, reset",
+      "check": "specified reset state and no stale completion",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "lanes-byte-word",
+      "gate": "lanes",
+      "stimulus": "byte and word at even/odd addresses; memory FFFFFh and IO FFFFh",
+      "check": "active lanes, wrap, ordered split and exactly one write per active byte",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "ready-stalls",
+      "gate": "ready",
+      "stimulus": "0/1/7 wait schedules on each fetch/read/write; reset while waiting",
+      "check": "stable transaction, one completion, no cancelled write",
+      "backend_selftest": "tools/tests/test_cpu_transport.py",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "queue-capacity",
+      "gate": "queue",
+      "stimulus": "fill six bytes, consume one/two, odd first fetch",
+      "check": "six usable bytes and independently visible fetch/architectural IP",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "queue-flush-smc",
+      "gate": "queue",
+      "stimulus": "modify queued code with/without taken jump; CS/IP wrap",
+      "check": "old prefetched bytes until flush; new target bytes after flush",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "tf-trap",
+      "gate": "interrupts",
+      "stimulus": "POPF/IRET TF changes and following instruction",
+      "check": "Intel-qualified trap boundary and stacked CS/IP/FLAGS",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "sti-shadow",
+      "gate": "interrupts",
+      "stimulus": "INTR around STI and following instruction",
+      "check": "IF shadow and stacked return address",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "ss-shadows",
+      "gate": "interrupts",
+      "stimulus": "MOV SS/POP SS with NMI/INTR/TF at each boundary",
+      "check": "qualify each Intel source separately; old/new stack and saved IP; NEC expectations cannot be copied blindly",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "hlt-wake",
+      "gate": "interrupts",
+      "stimulus": "HLT with NMI and INTR at IF=0/1",
+      "check": "wake/accept/return state, no free-running instruction retirement",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "rep-restart",
+      "gate": "interrupts",
+      "stimulus": "REP strings with CX=0/1/several, interrupt between iterations",
+      "check": "prefix restart IP, remaining CX and exact writes",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "inta-two-windows",
+      "gate": "ownership",
+      "stimulus": "accepted INTR with competing bus request",
+      "check": "two INTA windows, vector on second and no DMA grant inside sequence",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "rqgt-lock",
+      "gate": "ownership",
+      "stimulus": "maximum-mode request/release around normal and locked RMW",
+      "check": "ownership at legal boundaries; no interleaving inside LOCK; board bridge pending",
+      "simulation_status": "tested-documented-model",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites"
+    },
+    {
+      "id": "test-wait-esc",
+      "gate": "coprocessor",
+      "stimulus": "TEST active/inactive, WAIT, ESC and interrupts",
+      "check": "Intel-qualified 8087 handshake; no optional FPU support claimed",
+      "simulation_status": "partial-CPU-side-only",
+      "physical_NMOS_status": "pending",
+      "evidence_scope": "Current isolated bank plus retained previous source-bound CPU directed suites",
+      "external_8087_arithmetic": false
+    }
+  ],
+  "latest_isolated_evidence": "evidence/own-isolated-20261024/summary.json",
+  "previous_digital_evidence": "evidence/own-nmos-digital-20261024/summary.json"
+}

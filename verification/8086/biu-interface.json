@@ -1,0 +1,95 @@
+{
+  "schema": "pc1512-own-biu-interface-v4",
+  "stage": "logical BIU plus separate maximum-mode shell/independent8288 digital sequencer",
+  "license": "original MIT RTL/bridge; host adapter uses GPL common bank",
+  "clock": {
+    "unit": "one rising clk edge",
+    "probe_hz": 8000000,
+    "cpu_enable_divider": "not defined",
+    "physical_READY_sampling": "maximum wrapper accepts already-synchronous READY at completing T3/Tw edge; external8284/CDC and analog setup/hold excluded"
+  },
+  "queue": {
+    "capacity": 6,
+    "consume_bytes_per_tick": 1,
+    "push_bytes_per_tick": [
+      0,
+      1,
+      2
+    ],
+    "simultaneous_push_pop": true,
+    "full_empty": "explicit count, no reserved empty slot",
+    "contents": "byte0=head; unused bytes zero",
+    "empty_take": "ignored"
+  },
+  "fetch": {
+    "reset_cs": 65535,
+    "reset_offset": 0,
+    "even": "word only when at least two free queue slots",
+    "odd": "high-lane byte then aligned words",
+    "address": "((CS << 4) + fetch_ip) modulo 2^20",
+    "offset_wrap": "16 bits before subsequent segment calculation",
+    "consume_ip": "next EU stream byte, not retired architectural IP",
+    "fetch_ip": "next unrequested code offset",
+    "enable": "stops new speculative requests; current cycle completes",
+    "schedule": "registered room/reservation decision; two-clock occupancy delay after code completion when pre-write queue count exceeds two; no extra T4 bubble between eligible cycles"
+  },
+  "redirect": {
+    "priority": "clear queue and set CS/consume_ip/fetch_ip at this edge",
+    "inflight_fetch": "drain bus but discard its data; sticky poison survives multiple redirects",
+    "inflight_operand": "continues, including second half of odd word",
+    "bus_requests": "never silently withdrawn by redirect",
+    "occupancy_delay": "clear the old queue prefetch_delay on redirect; a coincident old CODE completion must not reapply it"
+  },
+  "operand": {
+    "accept": "op_valid && op_ready at edge; producer holds payload until accepted",
+    "capacity": "one logical request total; held response blocks next acceptance",
+    "priority": "finish active cycle and odd-word second half, then accepted operand before eligible prefetch",
+    "input_address": "16-bit segment and offset; EU selects segment and calculates EA, BIU adds physical segment base",
+    "memory_wrap": "increment 16-bit offset before adding segment base, then wrap physical address at20bits",
+    "io_wrap": "low 16-bit +1, separate backend namespace",
+    "word_even": "one both-lane cycle",
+    "word_odd": "logical low byte on high lane; high byte on low lane at next address",
+    "response": "held valid/data until response_ready; logical byte in low8, word in16; write response echoes transferred data",
+    "reserve": "op_reserve prevents new registered prefetch decisions; accepted prefetch/active cycles drain",
+    "early_response": "response_early/data combinational at final completing T3/Tw; if response_early_ready, consumer commits at that edge and no redundant held response follows; otherwise held response_valid/data remains available"
+  },
+  "bus": {
+    "kinds": {
+      "0": "CODE",
+      "1": "MEMR",
+      "2": "MEMW",
+      "3": "IOR",
+      "4": "IOW",
+      "5": "INTA (two abstract transactions requested by EU)"
+    },
+    "phases": {
+      "0": "idle",
+      "1": "T1",
+      "2": "T2",
+      "3": "T3",
+      "4": "Tw",
+      "5": "T4"
+    },
+    "lanes": {
+      "1": "low/even",
+      "2": "high/odd",
+      "3": "both/even word"
+    },
+    "valid": "T1/T2/T3/Tw, deasserted in T4/idle/reset",
+    "payload": "kind/address/lanes/write-data stable until completing data edge",
+    "complete": "backend completion in T3/Tw; maximum shell connects synchronous READY and AD input",
+    "reset": "bus_cancel and invalidation; backend must cancel its outstanding response on reset",
+    "electrical": "see maximum-interface.json for explicit AD/status/OE/8288/QS/RQGT pins; digital clock-state simulation only",
+    "arbitration": "bus_hold prevents launch at idle/T4. Wrapper waits for LOCK and bus_atomic clear. Odd second-half atomic clears at completing T3/Tw.",
+    "announce": "launch_valid/kind previews next T1 during preceding T4/Ti; maximum S2:S0 setup precedes 8288 falling-edge sampling"
+  },
+  "claims": {
+    "ISA_execution": false,
+    "physical_timing_equivalence": false,
+    "VDU_or_SDRAM_integration": false,
+    "production_CPU_selection": false,
+    "z8086_fallback": "retained"
+  },
+  "EU_observation": "bus_idle=phase0, bus_tail=phase0 orT4, fetch_completing=successful non-poisoned CODE sample; internal scheduling inputs, no physical pin claim",
+  "CS_load_without_flush": "EU code_segment_load/data update future CODE CS without changing IP/queue; already committed CODE address/data retained. Used by undocumented POP/MOV CS, independently tested old/new code paths."
+}

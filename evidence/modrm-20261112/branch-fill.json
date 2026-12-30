@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "cases": 36,
+  "pre_fix_defect_detected": false,
+  "source_sha256": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b",
+  "executable_sha256": "df9d56a0ad7ea5f3cfefc0b9801bc15bb810d6a1fd8da3d2b1a6ec1e02f56417",
+  "physical_NMOS_tested": false
+}

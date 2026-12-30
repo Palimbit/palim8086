@@ -1,0 +1,256 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-11-12",
+  "baseline_revision": "c8cc71f3067b849f21da8d125c6d726c5b129e4e",
+  "original_intake_records_unchanged": true,
+  "changes": {
+    "component.json": {
+      "before_sha256": null,
+      "after_sha256": "3047e3ad584b6a66c0b8efd2e6bb398bda12ac367ef5afdb3fa290b3c282cd5d",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "NOTICE.md": {
+      "before_sha256": "5609510816a7f2865331e856cb6d385ddb73f1d9c6c420b5e377e37bff6ead7f",
+      "after_sha256": "a1d2a0fb33493be871a990996d3f07f5aae4aca2998d480efccf52615448fb5e",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "README.md": {
+      "before_sha256": "7e2a98bbae1db94f5486e323bdf9388cf22bc5d04f63ffa3ed2b0fd9d5663868",
+      "after_sha256": "aee18d9eba2fa2d71c07e6f166b50315fafce81656fec9be4e8945085b82f469",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json",
+      "history": [
+        {
+          "through_revision": "27b46417d5e5445dfe301392a2938496ca801055",
+          "sha256": "e0192992d54b57af82297fd47d137f7aa2b6cf7630ffb2e46616f660ffc7da00"
+        }
+      ]
+    },
+    "docs/interface.md": {
+      "before_sha256": "aafdb12028c0ccbd401bda1dbaecb8ff660e0637beceb21cd38a53446beac059",
+      "after_sha256": "780629de8f0b144971a0a8e8ec68abd78ccdb6745fad78830e1e39fb86e43f53",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/release-review.md": {
+      "before_sha256": null,
+      "after_sha256": "72b1d1f6fa033860c2e6bd274d17e4efa7c9f7e8b698d92851916ce1dedd48f9",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/validation.md": {
+      "before_sha256": "5c310e9c67ee29a1574200f84fedaf4e25c89c0af649c989c8deb4f42519c597",
+      "after_sha256": "dca630a2605f406f1e445968c2f846880f5f373980b542bfffc58720075e09e4",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "LICENSES/GPL-3.0-or-later.txt": {
+      "before_sha256": null,
+      "after_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "rtl/all.f": {
+      "before_sha256": null,
+      "after_sha256": "c8eaca24c834ada1196ba436250c98e4fbac4b1baa5a03b854157268bd9aec66",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "rtl/native.f": {
+      "before_sha256": null,
+      "after_sha256": "3138b104655213ed2f6d84201c5b6531549f7cf23583763dbb0837fc30f76f4c",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_branch_fill.py": {
+      "before_sha256": null,
+      "after_sha256": "9d12ac6e9a3654426c6a8325f8d82ecde8760bb6b4691b186ffdde98fbdbd75e",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_isolated.py": {
+      "before_sha256": "6b2bf5557efd8907fc1076aaf7cb88e83e53cad4688b39c48a118d13e76fb757",
+      "after_sha256": "886c701c0ac348bb8f3e7ca807601fdd4c048d5a9ecd0197d72891499d01ac08",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_bus_edges.py": {
+      "before_sha256": "401b02cca73a384e255b304725332597337120b1324ea89cd9dfaaa885823685",
+      "after_sha256": "576cc271b97954f6ec48e95d2a5dfa62239b0f888675eea221d72cfa201df2d5",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_closure.py": {
+      "before_sha256": "da792bf1c5d6acd96d10474b1eb3a0b05a42c7fe07775c3a800796892ff550b0",
+      "after_sha256": "807a3e335c65b63a6a573c1accc527a0a5e0e9d6218b2226afc8955903dcfcfd",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_events.py": {
+      "before_sha256": "a85ec51e21748a6313ef8e7413b68e8922a13f5f1363f4d0e23be96e229a3acd",
+      "after_sha256": "cc6630a2c4870d7b7a76d56bdb5bfde2b15ec33c9f4f7f6e8622736158fe7f37",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_event_timing.py": {
+      "before_sha256": "9208304334d0432d691788b0f0183fa7aa7d18654b3bb38d93704a85a2432a5f",
+      "after_sha256": "e04c586cfc069946b0988c50f207e6849e4706efdbc649ca9b8c6423bd641996",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_flag_edges.py": {
+      "before_sha256": "6db972bab05d464ed35fca7107a1633be9a40a2a02e83e4a4521af0c2b91ac15",
+      "after_sha256": "5737180f014a9229a24e931fbb3e57acdc9015e67643bee3efe00627ba864659",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_cpu_nmos_wait.py": {
+      "before_sha256": "7151d276ba139357689fc45774ae7861cccabc812fb74fae2aa08c6a2116e9e7",
+      "after_sha256": "ea9de0cc3b6ae98230149f183fbb257ebea89eed68661f41ba02b8ecbe39cf61",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_export.py": {
+      "before_sha256": "294deadbbb63024f6fb877838f88955d84a49bed9faaa86ddcf1ca82cf9ce9f5",
+      "after_sha256": "0c28740c612b696b2192443aa1dbc51411b3f49894547ef133a99003d4885450",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_release.py": {
+      "before_sha256": null,
+      "after_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/cpu_coverage.py": {
+      "before_sha256": "737962f860cc1b3a0d6997022557c28c8fdbe304611f931f8754a146c8a148cc",
+      "after_sha256": "4ed87195953a943de80994a076d05c34fd8f3c403de35380068f1785d1fff089",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/measure_cpu_biu.py": {
+      "before_sha256": "3346125d4406a282185e4bfadaa47211a7c00078011e82abf986bd05e140ae4d",
+      "after_sha256": "1ddbd630d7719c5e82273fa09a9edccba1df919bbdd02acd2d2ddabf2b998dd6",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/measure_cpu_eu.py": {
+      "before_sha256": "4cae3708b4fed11d4396d5bceb8b036dd16b9fb4f48411ca25e4e0c3afd392bd",
+      "after_sha256": "229279c781088e2de295cda7aaa9f29307442d63c49d44cbe2deea8a40be5139",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/measure_cpu_frontend.py": {
+      "before_sha256": "7eea0b1a46a546f6dadab738cc0d0dccbaab196722b651f86b1678bbf13a557e",
+      "after_sha256": "ab32ec53eaa2463e21122242e698ac3ce6378090a1ace3847022fb1a0d9681c0",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/measure_cpu_isolated.py": {
+      "before_sha256": "840d733f4263ca8adadcbda7891dd6c0ed65e0335bb91ceb685cf37eaa04472a",
+      "after_sha256": "ac74bdb15100ba9bacf76f4950a50462ee5de3f8d857b9102fe9f04ce49d55c6",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_area_equivalence.py": {
+      "before_sha256": "f4833256b5109e9b586da7f1546c107f135207f363ac3510d5ceb8274bc2cb32",
+      "after_sha256": "850543538ed34d6dcd310440f8ac5c28d863c65ca26a84ccac819e2eac97755a",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json",
+      "history": [
+        {
+          "through_revision": "27b46417d5e5445dfe301392a2938496ca801055",
+          "sha256": "89715978e59b0793a839a52870697de926633f3f54482ba9b60be12fe4fcf49a"
+        }
+      ]
+    },
+    "tools/run_cpu_biu.py": {
+      "before_sha256": "a9695565145d28df156205e2b1832abbd1fb75bf6d10e17585404b08fdb73cf2",
+      "after_sha256": "9839b186dd3edf6099d0f262793f24163c3907dc7ac17539d90b43534f42cd97",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_eu.py": {
+      "before_sha256": "3bf7e5030bfa53271be977a9ae83a15c7c36b880cf0c5aff4e133ec98a0a744a",
+      "after_sha256": "8cab06319e5e642f00fbe86405734498257907e7c352c794eee70cc1a8e3ce35",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_frontend.py": {
+      "before_sha256": "fd054b30653db6438e90a88c6ff80910893ac516b49222eb0820a329c4e00e3c",
+      "after_sha256": "6769bcf35f93df2d399b60812314605de352cb3cc9d758924600e613f7cef1c0",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_isa_suite.py": {
+      "before_sha256": "e8793a63f05c98a05bfa42116755d2ac40dab93acf3e6d4cd739eb769082dc38",
+      "after_sha256": "7d4539c25390b455393879081b65c9145f254c2ecb0a491b5c67abeedb5c9a4e",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_isolated.py": {
+      "before_sha256": "74afdea4fc87ab92c10dcc6febed6c4d83eb96e351dbc86a4b08ce08cae0490b",
+      "after_sha256": "edcc1dc4263cada032352d61e3ad9ec11e2c81b99ac9ec6a1a6035bf5a29eab9",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_maximum.py": {
+      "before_sha256": "8c607ce83425b2235efa7e9f7b0d1675061be13df96a6415c9818845414565d5",
+      "after_sha256": "f38590a2fba3137cf0418b3558f3c6453a88b9a48ce1ebbede5c934b4b0a5800",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_cpu_timing_suite.py": {
+      "before_sha256": "ad7aa81e468dff4deb1512f0e218c527b92383bb810989dddd3ae5af49beb22a",
+      "after_sha256": "a48c19fc199521bbb99ce6e84e0452992cf3a8e699be96676af492ceb5f5a0c9",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "rtl/cpu/pc1512_8086_eu.sv": {
+      "before_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054",
+      "after_sha256": "e88ecbd21be00e41c5df8530797c8867da55ed37b4f3b2f12c5ff753a0c7b347",
+      "reason": "Retain qualified PC1640 DECODE/ModR/M shared GPR reads on current main. See verification/pc1640-decode-sharing-20261112.json; combined qualification belongs to consumer.",
+      "history": [
+        {
+          "through_revision": "27b46417d5e5445dfe301392a2938496ca801055",
+          "sha256": "c8d0dab49e2a0c857e74a4d2e212c7a75309ac1c2bc7cdd825aabce5eeb854b4"
+        },
+        {
+          "through_revision": "d74cf7cdd9295b0f3906380972a772b37fde4a43",
+          "sha256": "bb1b9746b68b5f020ede3cc204f73ea192ec3fb6780640549c7718343759905b"
+        }
+      ]
+    },
+    "evidence/review-20261112/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "8cf9a5eac48a17ab4f3a82fbae4c012387989605926a66d97a58df98e4279282",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    ".gitattributes": {
+      "before_sha256": "5a6c3f1f831526cc44e29c098a177c535863da21d17725b283b36151829a3651",
+      "after_sha256": "efe875b1717f74e7b88a0db2f1f9253987fa91ac54e7477867e9ddee5fe23f27",
+      "reason": "Preserve reviewed JSON/file-list LF bytes with Windows core.autocrlf"
+    },
+    "docs/area-optimizations.md": {
+      "before_sha256": null,
+      "after_sha256": "4b1ec429760c74a962d0a832ae30f8c6bb7aeb47f10f626fdc3023dd4fa0fcda",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "docs/modrm-selectors.md": {
+      "before_sha256": null,
+      "after_sha256": "29a52e726451b908c5f09daa28dffb0d932299c08fc9cb382f1606c742facc6d",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "tools/check_modrm_equivalence.py": {
+      "before_sha256": null,
+      "after_sha256": "c3c9da46b478ea26a80043f5a8304b8943fe31705644b96e6dcde58e4fd808c1",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "tools/modrm_profile.py": {
+      "before_sha256": null,
+      "after_sha256": "9d4a3e2485a52380d66fc7c3a4b58686d2d55dcaaf2439dc767b9ce83c9d5f96",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "verification/modrm-promotion-20261112.json": {
+      "before_sha256": null,
+      "after_sha256": "5adf953b31a2b562b405b47e40baeb4c37f605be4563d56b8b31528d70c31dd4",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "evidence/modrm-20261112/arithmetic.json": {
+      "before_sha256": null,
+      "after_sha256": "7196249bbd60da942e54cdbc01e3da56b0aecb40295525e535c7c2279680f98c",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "evidence/modrm-20261112/branch-fill.json": {
+      "before_sha256": null,
+      "after_sha256": "9a9eb00d28a5fa09ebf826897b7f1dfdc3ced1ca66f938fb13a82a8ab0a9d512",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "evidence/modrm-20261112/equivalence.json": {
+      "before_sha256": null,
+      "after_sha256": "990fe040a7527c0ab22c53389d1befc925feb82e30f64b6682348c28bc627f63",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "evidence/modrm-20261112/eu-verified.json": {
+      "before_sha256": null,
+      "after_sha256": "be7547824b773f827c44122e2625cf9a79c398061d0e95e5ef500d8dfaf1965b",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    },
+    "evidence/modrm-20261112/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "69fe2a053ee5c30e09b65fd7993e4601e7dec1b9debca2c92100e8b6a302cf6a",
+      "reason": "Owner-authorized shared ModR/M promotion; READY remains in consumer. See docs/modrm-selectors.md and evidence/modrm-20261112/summary.json"
+    }
+  },
+  "normalization_note": "New promotion files use LF; original raw emitted results and hashes are retained. Historical intake bytes remain unchanged."
+}

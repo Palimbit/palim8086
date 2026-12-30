@@ -1,0 +1,516 @@
+{
+  "schema": "palim8086-private-export-v1",
+  "date": "2026-10-28",
+  "source_project": "pc1512-z8086-evaluation",
+  "source_branch": "research/amstrad-pc1512-z8086-evaluation",
+  "source_HEAD": "243bd0595fef8059de13aa4de94993300702a27d",
+  "source_working_tree_dirty": true,
+  "revision_note": "HEAD is not the CPU working-tree snapshot; per-file hashes bind the exported implementation.",
+  "files": [
+    {
+      "source": "rtl/cpu/pc1512_8086_biu.sv",
+      "destination": "rtl/cpu/pc1512_8086_biu.sv",
+      "sha256": "3aa5a4550137bfdfcb9789749c4ccfa555d7b2f3c2728014a57b9bcfc6f3cf3f",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_eu.sv",
+      "destination": "rtl/cpu/pc1512_8086_eu.sv",
+      "sha256": "515a64ad0c994e25103075cdb7605bf2c20a74a2af2e9e3ab73bb51cf42c0104",
+      "transformation": "PC1640 area-preserving algebraic rewrites; original intake sha256 retained, current export_sha256 identifies optimized RTL; CRLF normalized to LF for a focused patch",
+      "export_sha256": "21e409cdbb9ac4884d952e04a3b587f778c9ea6f760cf23c38fbee1e7f404054"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_frontend.sv",
+      "destination": "rtl/cpu/pc1512_8086_frontend.sv",
+      "sha256": "050a5a60286c0a4cf4b3d44c853e7ea4727873647ad9014970199a002b483a9d",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_inputs.sv",
+      "destination": "rtl/cpu/pc1512_8086_inputs.sv",
+      "sha256": "bd7d3c9f69c67eea820d6c588556758941f6f279a0cb4aafc06fe8a8e35b0b97",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_isolated.sv",
+      "destination": "rtl/cpu/pc1512_8086_isolated.sv",
+      "sha256": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_maximum.sv",
+      "destination": "rtl/cpu/pc1512_8086_maximum.sv",
+      "sha256": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_minimal.sv",
+      "destination": "rtl/cpu/pc1512_8086_minimal.sv",
+      "sha256": "ba5785eac3b2227468bd055cc2fda3f338b0c3e427d749835fd1ebf541dfc278",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8086_queue.sv",
+      "destination": "rtl/cpu/pc1512_8086_queue.sv",
+      "sha256": "ae35ba3fd5d5d12a887de2536cdb0f461c6afa945e392ebab0ba2b0c44522c12",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8284.sv",
+      "destination": "rtl/cpu/pc1512_8284.sv",
+      "sha256": "351164eee992aedc8225f2ca2ce7df2007505eee0d2ad1efbf3c6b0e61b0e3cb",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "rtl/cpu/pc1512_8288.sv",
+      "destination": "rtl/cpu/pc1512_8288.sv",
+      "sha256": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_eu_bridge.cpp",
+      "destination": "sim/cpu_eu_bridge.cpp",
+      "sha256": "718d27d13ce29dd32e276821fad8aebd56a64e7dd6759d075af0ad0909888497",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_biu_bridge.cpp",
+      "destination": "sim/cpu_biu_bridge.cpp",
+      "sha256": "ba6528ae7b5d646b67b3dbc458dc17f06fb0798738bbee4ab50dc27e7d3c851d",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_queue_tb.sv",
+      "destination": "sim/cpu_queue_tb.sv",
+      "sha256": "4c097ff6b5afb16ed5edaea6156327f32a519c4410f45d49fdf70863331e9b8a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_frontend_test.cpp",
+      "destination": "sim/cpu_frontend_test.cpp",
+      "sha256": "cd022ef205e4b875207047724542b6daab3ad9fcf4f9c85ca6b93bf9d622489a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_maximum_test.cpp",
+      "destination": "sim/cpu_maximum_test.cpp",
+      "sha256": "898c398bae7f09ba6a492bebfda42e20369d30a7520310566d87e84f3df1ee41",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_isolated_test.cpp",
+      "destination": "sim/cpu_isolated_test.cpp",
+      "sha256": "8419b5c50c51f196421bd3f2b3f1c3f44a3e9c5c4a5578fd0639f897c6930136",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/cpu_bios_test.cpp",
+      "destination": "sim/cpu_bios_test.cpp",
+      "sha256": "171aebed87625d8a4bfc08574fb9aab15fd2969e5f82631c7f57cdb991ed1133",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "sim/pc1512_early_board.hpp",
+      "destination": "sim/pc1512_early_board.hpp",
+      "sha256": "acde061d122bea077cfa85603bca5d3e011254e574dfb9867f83f64cacaab89f",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "tools/check_cpu_isolated.py",
+      "destination": "tools/check_cpu_isolated.py",
+      "source_sha256": "5550a09f777cca8b5fec14140209cb7d25f095773bbb989b77d8edb8aa641c23",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "6b2bf5557efd8907fc1076aaf7cb88e83e53cad4688b39c48a118d13e76fb757",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_bus_edges.py",
+      "destination": "tools/check_cpu_nmos_bus_edges.py",
+      "source_sha256": "c1f197aeb756c67b43d6107a11f9d58e6c9c416152e9dea64a59a319ab9e64fc",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "401b02cca73a384e255b304725332597337120b1324ea89cd9dfaaa885823685",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_closure.py",
+      "destination": "tools/check_cpu_nmos_closure.py",
+      "source_sha256": "35ef75d757e5120eb5570d088df61635ffa241568e952935ce3e7a43b6e62f6e",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "da792bf1c5d6acd96d10474b1eb3a0b05a42c7fe07775c3a800796892ff550b0",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_event_timing.py",
+      "destination": "tools/check_cpu_nmos_event_timing.py",
+      "source_sha256": "f390f7f079c8b2c136582cffc5a2e0cdc877394d1e91051a870b0e52dcd41592",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "9208304334d0432d691788b0f0183fa7aa7d18654b3bb38d93704a85a2432a5f",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_events.py",
+      "destination": "tools/check_cpu_nmos_events.py",
+      "source_sha256": "121c55a4d698e139c255a013de348e801ca59e4ebf855aaa7dbdf3a758115d04",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "a85ec51e21748a6313ef8e7413b68e8922a13f5f1363f4d0e23be96e229a3acd",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_flag_edges.py",
+      "destination": "tools/check_cpu_nmos_flag_edges.py",
+      "source_sha256": "0be02b348e1393669176469455b40ff3178319322179c580b5f06b4956763c19",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "6db972bab05d464ed35fca7107a1633be9a40a2a02e83e4a4521af0c2b91ac15",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_nmos_wait.py",
+      "destination": "tools/check_cpu_nmos_wait.py",
+      "source_sha256": "c7cf856f1e4c7f4cb9a4467982db72f853fde86006b6ca32d48f34e4c7d98991",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "7151d276ba139357689fc45774ae7861cccabc812fb74fae2aa08c6a2116e9e7",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/check_cpu_timing_fixtures.py",
+      "destination": "tools/check_cpu_timing_fixtures.py",
+      "source_sha256": "e77aef796d043f6a2d1e9de8fe092f0c69c9e7d1193d676c6db73a23dbe7a084",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "0f01498dc7787b66aec32f8ba3ace4ef1605cbd3e276b046a7bba90f080adc8d",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_biu.py",
+      "destination": "tools/cpu_biu.py",
+      "source_sha256": "28b2188fdaa19c7a9375f67c9b2e5d22aec1e2bc63ce844c4f808c489e93688c",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "ddc7ed0a8cfd87d0611be70e7e5d10b87c36366d0f648ab8ef835990c36d01da",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_common.py",
+      "destination": "tools/cpu_common.py",
+      "source_sha256": "5e85bda1fdf2a1a2cf70b3a8c96e85c07847f1e216999fa342cb24a463622b81",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "efe036d964fb7ad91e73d4a86501f8efab353fdca2640bbfc11938a98eed0f34",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_coremach.py",
+      "destination": "tools/cpu_coremach.py",
+      "source_sha256": "577517b4cf798f485f3b8b7db344372cb30eb7452245ccf66ba6cfa81e267cbf",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "6b0abd7b797f994472b96383c46fb744c6cec1e5cf8665edecf3f3608bc67a63",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_coverage.py",
+      "destination": "tools/cpu_coverage.py",
+      "source_sha256": "6b5395f96fe08bc2dc1fc5d6d917d5f118656472c876c9097bcecdeaa6e7dd56",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "737962f860cc1b3a0d6997022557c28c8fdbe304611f931f8754a146c8a148cc",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu.py",
+      "destination": "tools/cpu_eu.py",
+      "source_sha256": "e4bfd9c7bb2a6b1f8ff619d5f883a4b2d34b76a99c9e58fb8361b15b5c01e9f8",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "bc13a0f025e92b796c5cea07b8342339f1821a59e24598df36c98b01d04e53de",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_alu.py",
+      "destination": "tools/cpu_eu_alu.py",
+      "source_sha256": "f8342e3cf15c249528186968b2f674254a52fcb1beb1713f499798cb555ad103",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "52cad2cdcd60e703e0599e32f56099782968774e4e7561300238da4016a510e1",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_data.py",
+      "destination": "tools/cpu_eu_data.py",
+      "source_sha256": "dde5a2b41558ca6e89e6b025616368e9fbc1f82ba0ed7c7882a83a2526c9bd8c",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "4029efcac89dd74defef339b4906b8e5e2b8714559b85c3f90834bcffdcd55e0",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_interrupt.py",
+      "destination": "tools/cpu_eu_interrupt.py",
+      "source_sha256": "a4d2dc1899c4965871c17df182580da77619e5f555e3d20c8ca58c19cb12e986",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "8fee900f78c239f71e1763f7e7358e27642b4d3ded3682d987edd13f485c28a1",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_stack.py",
+      "destination": "tools/cpu_eu_stack.py",
+      "source_sha256": "deea480d2e3d1106aa8b6f552f38928124fa866f6daebc0d626422f91a023927",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "69ad8a83f794e9616ffbbce9b3ccab5270da02c8dd15684695134f9e7918b8c3",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_stream.py",
+      "destination": "tools/cpu_eu_stream.py",
+      "source_sha256": "824355f4aa3b1be21a54aa9b26453f858dae81bd795495a73663a5acab378ffa",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "2f310036fb48e354a8ee1b1589d1fbfd55dfa6c5719ed3f15e283edb4a0cf894",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_strings.py",
+      "destination": "tools/cpu_eu_strings.py",
+      "source_sha256": "c2685d2b140faa198dbd6ae2ddaffc90e61f324e48c8092911948fc29e05d6e7",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "4721b23d5d0030504b8df17f4c8ac298c20e32461cae08b36006ad0df65b751a",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_timing.py",
+      "destination": "tools/cpu_eu_timing.py",
+      "source_sha256": "fed6bd788795f240b8ae7ba780a580ead772582968f7f9af16040311d2c0629b",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "cc2f8def69023f0d8f328ded80da4ab57eb6bdf35b47608fbfc90e905211d302",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_eu_transfer.py",
+      "destination": "tools/cpu_eu_transfer.py",
+      "source_sha256": "8fd0119417300bbd7413467cf59129ba78fe38fa16d291d071692c4ba21cf860",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "c7689d0e5a6909b45869bcc08694f3857de7dc1fbb37afce86086f0cf5de4155",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_isolated.py",
+      "destination": "tools/cpu_isolated.py",
+      "source_sha256": "b8c44452247035963c2f3ba4c24064abf5c52295845a78563d522c6e9528a4bf",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "c85a0469550bd24b0bdb7c06f370a360b86468f9592e37bc001a6dae2fcc3ff0",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/cpu_transport.py",
+      "destination": "tools/cpu_transport.py",
+      "source_sha256": "66dd243e5f159c095a017da1917609c5f28a0b169971f47430703cfffadc7e2f",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "a5af2df1144873dc2777c65506b2531aaa1277c7ea398b777a08a4cfb174b767",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/measure_cpu_biu.py",
+      "destination": "tools/measure_cpu_biu.py",
+      "source_sha256": "e41f5c42fde427e1468cd812b8885e111f3f56c1a29e85dfe114b6cda8b0af32",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "3346125d4406a282185e4bfadaa47211a7c00078011e82abf986bd05e140ae4d",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/measure_cpu_eu.py",
+      "destination": "tools/measure_cpu_eu.py",
+      "source_sha256": "624c4438ddb261ead9e1ee1c6f00702ec14dddec8b3e97c253c70d8c0499f46f",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "4cae3708b4fed11d4396d5bceb8b036dd16b9fb4f48411ca25e4e0c3afd392bd",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/measure_cpu_frontend.py",
+      "destination": "tools/measure_cpu_frontend.py",
+      "source_sha256": "65c524983fc624f7e0a0b14f100e04be8d8b7354af5ab501d4b2dc57bdb03d92",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "7eea0b1a46a546f6dadab738cc0d0dccbaab196722b651f86b1678bbf13a557e",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/measure_cpu_isolated.py",
+      "destination": "tools/measure_cpu_isolated.py",
+      "source_sha256": "7ca89b5f1e99be81ff44e1b8831af93f3c4cbe4011326e7715cdb3ea6ea40618",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "840d733f4263ca8adadcbda7891dd6c0ed65e0335bb91ceb685cf37eaa04472a",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/run_cpu_biu.py",
+      "destination": "tools/run_cpu_biu.py",
+      "source_sha256": "9ceb3af0451278141281162b4186e5d67aee8170530788262670aa0f0be0d5b9",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "a9695565145d28df156205e2b1832abbd1fb75bf6d10e17585404b08fdb73cf2",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/run_cpu_eu.py",
+      "destination": "tools/run_cpu_eu.py",
+      "source_sha256": "1137b8a3c1bd6f44c27511199f5fc02a3d6dff7a667a98232f27e9fa7e863af5",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "3bf7e5030bfa53271be977a9ae83a15c7c36b880cf0c5aff4e133ec98a0a744a",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/run_cpu_frontend.py",
+      "destination": "tools/run_cpu_frontend.py",
+      "source_sha256": "9598a70f6069e804ca781458d9f01a37705e55a93b26e445701830561ea6a4b4",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "fd054b30653db6438e90a88c6ff80910893ac516b49222eb0820a329c4e00e3c",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/run_cpu_isa_suite.py",
+      "destination": "tools/run_cpu_isa_suite.py",
+      "source_sha256": "95495a246f979145028a7942eaf610382ae4418d856d9be075140f813e4282f6",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "e8793a63f05c98a05bfa42116755d2ac40dab93acf3e6d4cd739eb769082dc38",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/run_cpu_isolated.py",
+      "destination": "tools/run_cpu_isolated.py",
+      "source_sha256": "c1fe25742ec46d105c1a4df2403c8f755c368adbb1a99ecd81623ebbb65ecd91",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "74afdea4fc87ab92c10dcc6febed6c4d83eb96e351dbc86a4b08ce08cae0490b",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/run_cpu_maximum.py",
+      "destination": "tools/run_cpu_maximum.py",
+      "source_sha256": "8aed87e6614b456753e8ac5c9fef3cce43e35e81312825fd1aafa3c1ec87162f",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "8c607ce83425b2235efa7e9f7b0d1675061be13df96a6415c9818845414565d5",
+      "license": "# SPDX-License-Identifier: MIT"
+    },
+    {
+      "source": "tools/run_cpu_timing_suite.py",
+      "destination": "tools/run_cpu_timing_suite.py",
+      "source_sha256": "fce3f83a7719ab58bc53fa7ac4a61e37002141543678bcf1058411dd8977a59e",
+      "transformation": "Configurable tool paths/environment and executable suffix; no RTL or test expectations changed",
+      "export_sha256": "ad7aa81e468dff4deb1512f0e218c527b92383bb810989dddd3ae5af49beb22a",
+      "license": "# SPDX-License-Identifier: GPL-2.0-or-later"
+    },
+    {
+      "source": "tools/tests/test_cpu_common.py",
+      "destination": "tools/tests/test_cpu_common.py",
+      "sha256": "683a8feaa857d0230c18ec5476c59cba237491b47ec0a8f1a7343197395f4ec6",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "tools/tests/test_cpu_transport.py",
+      "destination": "tools/tests/test_cpu_transport.py",
+      "sha256": "af17fea7107251e327aecebae62963a119aee04e6e1e6e688a95c8c07cf42737",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "tools/tests/test_cpu_isolated.py",
+      "destination": "tools/tests/test_cpu_isolated.py",
+      "sha256": "4fab3dba8469920461340bb8609c386b7ab6b00bfbf6394258b0693b9d872735",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/sources.json",
+      "destination": "verification/8086/sources.json",
+      "sha256": "0dec99575ef285ee8d1595e2a5ff3c3d80f4babb2c10c574231f4e98aa475358",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/coremach-source-sha256.json",
+      "destination": "verification/8086/coremach-source-sha256.json",
+      "sha256": "5735669372144214125da47b7246e4e2b41f0e7beae316649fc4017d705337eb",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/contract.json",
+      "destination": "verification/8086/contract.json",
+      "sha256": "fa321b8b2aca6989d7adbead124eff4185e5dec19c59bf561d1c63689fef43b7",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/biu-interface.json",
+      "destination": "verification/8086/biu-interface.json",
+      "sha256": "df22bd41183d6e98dd5a01a0a58d04f4dbaeb5a701daa9f9b0f47edd7981761d",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/eu-interface.json",
+      "destination": "verification/8086/eu-interface.json",
+      "sha256": "3a01677ca1d7a9d0f8fedb89e88cf0c637e41958e9b1387225e4d8368afbefed",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/maximum-interface.json",
+      "destination": "verification/8086/maximum-interface.json",
+      "sha256": "d3d6e9c5d9351486b9dbd30a0a75e86e75dd938c007aec9078b85f54bc82f554",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/isolated-interface.json",
+      "destination": "verification/8086/isolated-interface.json",
+      "sha256": "57c6a7ba818d886a3bbc39818a03ddb2199522e136eef8091cb83a4aabdf1834",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/isa-extension-selection.json",
+      "destination": "verification/8086/isa-extension-selection.json",
+      "sha256": "685b6c48c150dec3ae5ad13e59f54d1d02fc10a4f2f911319d92ecc530dabaa0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/timing-implemented-selection.json",
+      "destination": "verification/8086/timing-implemented-selection.json",
+      "sha256": "a8fcff9187b3f3969260954e8b81b38b6fc4b7a9220e430557c2d9eaae350c2b",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/timing-full-selection.json",
+      "destination": "verification/8086/timing-full-selection.json",
+      "sha256": "b942728b53d5787feeb73909a49246249d2a94bea0cf7a1d43d5b15e17de5baf",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/nmos-event-contract.json",
+      "destination": "verification/8086/nmos-event-contract.json",
+      "sha256": "eb95a4c5db6c7afe746be7722d3b88390dd7a0a0e4720a8ae014eba9699f7df0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/nmos-capture-profile.json",
+      "destination": "verification/8086/nmos-capture-profile.json",
+      "sha256": "9c68a3332631acd9311c3cb9451b8f7d043cae05c40a442feb2dd8494cea0c72",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/decode-coverage.json",
+      "destination": "verification/8086/decode-coverage.json",
+      "sha256": "b76f32f22dbbed6bbddfea7620894af607c8d6156cdbbd95432753c7942c5aee",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/directed-plan.json",
+      "destination": "verification/8086/directed-plan.json",
+      "sha256": "85b6bc6fd95a96fe554fa0b1614c5ac069cca7aca3fb5603c7261c40288d1bdc",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/PROVENANCE.md",
+      "destination": "verification/8086/PROVENANCE.md",
+      "sha256": "2599caf4be742d209065151b4f7057b0d2fc424e747c3ec36b5391c172f17e6c",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "LICENSE",
+      "sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "verification/8086/COPYING",
+      "destination": "LICENSES/GPL-2.0-or-later.txt",
+      "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+      "transformation": "byte-identical"
+    }
+  ],
+  "RTL_bytes_changed": false,
+  "private_assets_exported": false,
+  "CoreMach_executor_exported": false,
+  "80286_core_consulted_or_exported": false
+}

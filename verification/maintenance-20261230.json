@@ -1,0 +1,40 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-12-30",
+  "baseline_revision": "50e896b",
+  "applies_after": "verification/maintenance-20261224.json",
+  "original_intake_records_unchanged": true,
+  "summary": "AF after SHL, SHR, SAR and SETMO as the captures of the chips show it (issue 25). Intel leaves it undefined. The directed test fails with the previous RTL. Both execution units in lockstep: 64,000 shift and rotate vectors and 300 vectors of every other opcode file, 0 failures; bus and queue timing unchanged. Functional simulation; no board test.",
+  "changes": {
+    "docs/validation.md": {
+      "before_sha256": "d77eeb2992f81c2cd68609ca4c9bfd84192d36f6ebd0a2252322ec10b5f1462b",
+      "after_sha256": "91af98335cc6c9240bb0d8663a507acec743d714e475a72e9cdd882ec6baa339",
+      "reason": "Records the rule and its evidence."
+    },
+    "rtl/cpu/palim8086_eu.sv": {
+      "before_sha256": "df115b0fb282fa74499cbc3e4f93d4226fa93c63a10c0a61f7327dcfe4895f69",
+      "after_sha256": "ae9b5989984d937444322d50f1d676694045cb501b8d8f8ee852de645a091395",
+      "reason": "AF after SHL, SHR, SAR and SETMO follows the captures of the chips."
+    },
+    "rtl/cpu/palim8086_eu_compact.sv": {
+      "before_sha256": "9531112941dc66500cefab16489dbc6eb7de673403ea67ced521c972d66794b0",
+      "after_sha256": "18013b334e41fe2d7ef924ebd84cd40f5a90cda9b55272698e07dde1d04cbe12",
+      "reason": "Regenerated from palim8086_eu.sv."
+    },
+    "tools/cpu_common.py": {
+      "before_sha256": "efe036d964fb7ad91e73d4a86501f8efab353fdca2640bbfc11938a98eed0f34",
+      "after_sha256": "edee00c43f33fe403e10a01e6b94e1d8e02a0f0d31c5a813e8155982ab96671f",
+      "reason": "Compares AF after the shifts instead of masking it."
+    },
+    "tools/cpu_eu_data.py": {
+      "before_sha256": "4029efcac89dd74defef339b4906b8e5e2b8714559b85c3f90834bcffdcd55e0",
+      "after_sha256": "27904f087a5a80c4891e1e6dc1fc68f7f5926788d8313e281b7a97345d075aa2",
+      "reason": "Directed test of AF in every shift and rotate."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "5c1822e7b7d2df65990edbb975a7e743679c189a0b86c667d22fc788ef1efe7f",
+      "after_sha256": "35a364f58abd3362d98ac0bee56b35cb415e95b78e3f1f11674a09642f58a187",
+      "reason": "Adds this manifest."
+    }
+  }
+}

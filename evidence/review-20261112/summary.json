@@ -1,0 +1,64 @@
+{
+  "schema": "palimbit-component-release-review-v1",
+  "date": "2026-11-12",
+  "component": "palim8086",
+  "baseline_revision": "c8cc71f3067b849f21da8d125c6d726c5b129e4e",
+  "branch": "review/release-readiness-20261112",
+  "tests_passed": true,
+  "tests": [
+    {
+      "id": "candidate-directed/result.json",
+      "passed": true,
+      "result_sha256": "a33ab312abaed7f4c32d8c33104d61e3aa7af2b7d91f2b072875811105e639d2"
+    },
+    {
+      "id": "branch-fill/result.json",
+      "passed": true,
+      "result_sha256": "1f8891809f605073c5c08b7bb0e46c6de8343fb8444c74d39bd5124b9be4a6a3",
+      "cases": 36,
+      "pre_fix_defect_detected": true
+    },
+    {
+      "id": "review-eu/result.json",
+      "passed": true,
+      "result_sha256": "04ad28fbde048d1392ea475028429e8ca6f248597508398d70c2a4acbf3e4aae",
+      "SST_cases": 36000,
+      "directed": 144
+    },
+    {
+      "id": "review-timing-fixtures/result.json",
+      "passed": true,
+      "result_sha256": "2e54eb75755400e882af115ade6a14297b425c70d3b8b918607a34e8492b68eb"
+    },
+    {
+      "id": "review-arithmetic/result.json",
+      "passed": true,
+      "result_sha256": "7f52f411aab1568abcd0236e6bb84eedc5eee965b4b9dc04e0a30f5aa0827ad8",
+      "observation": {
+        "passed": true,
+        "checks": 2524288,
+        "byte_ALU_cases": 262144,
+        "word_EA_random_cases": 1000000,
+        "string_stride_cases": 262144
+      }
+    },
+    {
+      "id": "Python unittest",
+      "passed": true,
+      "count": 45,
+      "log_sha256": "376a31afb55aa0bee58b8ac5072e8d6430ce3571308fde07a7ea651e5fc689f9"
+    }
+  ],
+  "finding": "The component lacked the BRANCH_FILL interrupt-boundary correction already applied by PC1512. Ported that MIT fix; all 36 pre-fix cases fail and corrected cases pass. Fixed 20 build-directory junction guards, stale fallback metadata and incorrect bus_cancel documentation.",
+  "implementation_fidelity": "Documented 8086 functional architecture with declared digital/timing policies. SST is CMOS data, not physical NMOS qualification.",
+  "validation_confidence": "bounded standalone coverage; see exact results",
+  "real_hardware_evidence": "retained manufacturer/development references, no new captures",
+  "coverage": "45 bank units; 468 pin scenarios; 36 branch regressions; 144 directed EU records; 36000 SST architecture/operand comparisons; 9 timing-fixture captures plus 2 defective host fixtures; 2524288 arithmetic checks.",
+  "optimization_assessment": "Retain qualified shared arithmetic. Audit host-local register/prefetch derivatives separately before upstreaming; no new area claim.",
+  "primary_recommendation": "correct incrementally",
+  "new_full_core_fit": false,
+  "consumer_pins_changed": false,
+  "physical_hardware_tested": false,
+  "published": false,
+  "ARM_flash_SD_changed": false
+}

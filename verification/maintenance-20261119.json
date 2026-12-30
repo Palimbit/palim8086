@@ -1,0 +1,118 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-11-19",
+  "baseline_revision": "2b39cb8",
+  "applies_after": "verification/rename-20261119.json",
+  "original_intake_records_unchanged": true,
+  "changes": {
+    "README.md": {
+      "before_sha256": "8de99e8201daac390f010bda8847c5a617b37d79f60d120b439575d7494db9d6",
+      "after_sha256": "49e9c077f60dd566e6a18468b0006bcae679edc61d3aea2686c49c18117a6a18",
+      "reason": "Wording valid in both the development and the release repository. Later: documents tools/check_lint.py. Later: rewritten in plainer language for outside readers; no change to what is claimed as tested. States that the core is experimental.",
+      "history": [
+        {
+          "sha256": "d0e9b1ba7665276706b0f36bc4f459c6f30e8bcfdb26e06ab353cadb2a87318b",
+          "through": "a2c6b92"
+        },
+        {
+          "sha256": "37a42df63a35a80a52981413e354a13e6b998192da7fd96cf2dde1735c5c8de6",
+          "through": "3954a92"
+        }
+      ]
+    },
+    ".gitattributes": {
+      "before_sha256": "efe875b1717f74e7b88a0db2f1f9253987fa91ac54e7477867e9ddee5fe23f27",
+      "after_sha256": "325b7aafda7d04d76f71d615adc0d36c60194bb1df130bf841b2e29f97a484fe",
+      "reason": "Root JSON records keep LF on every checkout, so hashes recorded by the release repository are stable."
+    },
+    "rtl/cpu/palim8086_eu.sv": {
+      "before_sha256": "7d0ecedd4b7578dc94247f5d745a42b7f28d893e2858e6d29c4b82b1d4264b55",
+      "after_sha256": "21a84c39889b52a7c3cd68bd7e75ef8088f7cc17cf056ba419ed0c8fa38c70fa",
+      "reason": "Verilator -Wall lint cleanup without functional change; see evidence/lint-20261119/summary.json"
+    },
+    "rtl/cpu/palim8086_maximum.sv": {
+      "before_sha256": "08f462b987f0a09869763d334979e76b09c0546f6f3a4e90ba7b40d9a6ee49d3",
+      "after_sha256": "ab4dedaf5f25b0cd83fe4214c0619399664e6ac7c073897fe343e53b0b687a90",
+      "reason": "Verilator -Wall lint cleanup without functional change; see evidence/lint-20261119/summary.json Later: READY_PRE_SYNCHRONIZED parameter brought from the PC2086 consumer copy (2026-11-06 change there); default 0 keeps the pin-latch behaviour. Later: ready_direct input: per-transfer selection of the direct READY path, generalising the PC1512 consumer derivative so that the CPU carries no machine memory map.",
+      "history": [
+        {
+          "sha256": "ba2bd8966328286fd43e02156ae8c5a3bf7ca5eda001fd1fa26aa6c7ed2a9010",
+          "through": "f436b21"
+        },
+        {
+          "sha256": "08ed7db2037c7267c19347c7e0818527dbafe5c9c94cb766a360bd279ad1c744",
+          "through": "2dd899e"
+        }
+      ]
+    },
+    "rtl/cpu/palim8086_inputs.sv": {
+      "before_sha256": "3a5df432ba4b22acbc862f45c04245b4e28c2d77a65733183f82eac7eb1c7eb9",
+      "after_sha256": "20ef2b73bf36e1851a58cb0c9e324c19b0adf2c36fd55f18b52ffe3b8629b97c",
+      "reason": "Verilator -Wall lint cleanup without functional change; see evidence/lint-20261119/summary.json Later: Registered recovery_active flag equal to (recovery!=0), brought from the PC2086 consumer copy.",
+      "history": [
+        {
+          "sha256": "03acaea631aa6ac14587912cda2d597858e89d165f7fb382c2f844036ce9c8d8",
+          "through": "f436b21"
+        }
+      ]
+    },
+    "rtl/cpu/palim8284.sv": {
+      "before_sha256": "355e741ff04d8dc48f1e651398929c1baf2b1b5e750a6b18d80e874e5d0e0c20",
+      "after_sha256": "06b37e3bc07d69f24e08170e99230c86ef71e17b07c38aec7bd8d0d163bf15a3",
+      "reason": "Verilator -Wall lint cleanup without functional change; see evidence/lint-20261119/summary.json"
+    },
+    "tools/run_cpu_frontend.py": {
+      "before_sha256": "ca31176d2f39fb79a5b3c5fce21f5bcacf43e97003e4dbca3445f89b0ef65c4d",
+      "after_sha256": "6adc7cb39993bb73bbe35e129436ab6da9c76c5fcd1352be6956cd6bd0091834",
+      "reason": "Negative-test pattern follows the bit-selected RECOVERY_CLOCKS line"
+    },
+    "tools/run_cpu_isolated.py": {
+      "before_sha256": "9d65d7b0584ccc1762515a8b03da0e831ea198adde1cefed28290988665938a9",
+      "after_sha256": "939fcaa41253e262b84832c8252fca80c8cdb658f895c84aaf55536868b226db",
+      "reason": "Negative-test pattern follows the bit-selected RECOVERY_CLOCKS line"
+    },
+    "NOTICE.md": {
+      "before_sha256": "c14b272fbf762c117d72074710be1054c0bd0488c6b768fd6ff03181c3a911f9",
+      "after_sha256": "cdd2e01ba4024051aeb464a99b5033c172ae6504322b3e964d5eafecaecef956",
+      "reason": "Owner statement, 2026-11-19: no license had been decided before GPL-3.0-or-later; the earlier MIT header was a placeholder the owner did not choose. Wording only; the rename record keeps the literal header substitution."
+    },
+    "rtl/cpu/palim8086_isolated.sv": {
+      "before_sha256": "f9a95b1ce2a1fee28c399b75d54f137b1eeae53d2c397f7a4d1ee7d8e7e42614",
+      "after_sha256": "30826e411bb85c58545bcfc4c4107a75c64864f60d50dc77df14e53eb3c1612a",
+      "reason": "Passes READY_PRE_SYNCHRONIZED through to palim8086_maximum; brought from the PC2086 consumer copy. Later: Passes ready_direct through to palim8086_maximum.",
+      "history": [
+        {
+          "sha256": "4f5a64368f25bdbb19825d7d4a0cc4fabed2536db448f9659176a4460a010ea7",
+          "through": "2dd899e"
+        }
+      ]
+    },
+    "docs/interface.md": {
+      "before_sha256": "f6585a3a71f91adb7b1165dac9a4272bc5536c73e345516ddc2426827a03c27f",
+      "after_sha256": "e8ee44b988dfcc6fd142094759474f28de72e4eaf6244ae00cfc8fcb5d8c277d",
+      "reason": "Documents the conditions for READY_PRE_SYNCHRONIZED=1 and the 4-bit assumption of recovery_active, as reported by the PC2086 project on 2026-11-19. Later: Documents ready_direct.",
+      "history": [
+        {
+          "sha256": "db1de2a9dd24adefd433d2b16af38b35754febfa1430f09235d7e8491098b036",
+          "through": "2dd899e"
+        }
+      ]
+    },
+    "sim/cpu_maximum_test.cpp": {
+      "before_sha256": "fa58051fd88545b8eb3e51b39f2997de5bd8e68167f706ad760fcb54cc9c8ef0",
+      "after_sha256": "22ef551d5a9acdb46512e181ab7e55eb8731dca5c06108d5bebba0a37fb9f45f",
+      "reason": "Checks ready_direct against the latched path for a late and for a stable READY."
+    },
+    "tools/run_cpu_maximum.py": {
+      "before_sha256": "3b65650db2794930c29f4dd8ce6876c2c5cb856cc55d4926fe5e463c73eeae4c",
+      "after_sha256": "16b2d960b6a31256d4c128f0dc582611f7ab4b6a1c1191f379704bf4837a6b02",
+      "reason": "Negative controls ready-bypass and ignore-hold match the current source again; new control ready-direct-ignored."
+    }
+  },
+  "removed": {
+    "LICENSES/original-root-license.txt": {
+      "sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "reason": "Owner decision, 2026-11-19: the placeholder MIT text was never the license of this component and is removed to avoid confusion. verification/rename-20261119.json still names it; that record is kept unchanged."
+    }
+  }
+}
